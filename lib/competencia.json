@@ -1,0 +1,105 @@
+{
+  "actualizado": "2026-12-02T20:21:42.361Z",
+  "nota": "Lo llena cada 2-3 horas la tarea 'testigo-competencia-hoy': noticias que Cerebros y City Reynosa publicaron, con titular y texto propios de TESTIGO y foto de un medio. Se muestran 36 h en el apartado 'Cerebros / City Reynosa'.",
+  "notas": [
+    {
+      "id": "cmp-tijuana-inundaciones-frente-frio-10",
+      "origen": "Cerebros",
+      "fuente": "El Imparcial",
+      "fecha": 1796240940000,
+      "seccion": "mexico",
+      "titulo": "Lluvias inundan Tijuana: cientos en albergues y rescates por todo el día",
+      "texto": "Las lluvias del frente frío número 10, reforzadas por un río atmosférico, dejaron calles y vialidades bajo el agua en Tijuana entre el martes y este miércoles. La Vía Rápida, la zona de la garita y varias colonias se inundaron, y hubo autos atrapados, estacionamientos anegados y deslaves.\n\nEl gobierno de Baja California reportó cerca de 300 incidentes y 60 rescates, la mayoría en Tijuana. Las autoridades federales activaron el Plan DN-III-E y el Plan Marina, con 256 personas en refugios temporales y una persona no localizada. Al mediodía del miércoles la lluvia había bajado, pero siguen los operativos de búsqueda y atención.",
+      "imagen": "https://www.elimparcial.com/resizer/v2/VBMLCT5OQ5BKNFW2Z5S7PCZMSE.jpeg?auth=94a13abf40dfaddb508284477b31d22b9eb884be63e0b286a008a53ddb70ff07&smart=true&width=1200&height=630&quality=70",
+      "link": "https://www.elimparcial.com/tij/tijuana/2026/12/02/lluvias-dejan-autos-atrapados-estacionamientos-inundados-y-danos-en-tijuana/"
+    },
+    {
+      "id": "cmp-alertas-celulares-huracanes-tsunamis-lluvias",
+      "origen": "City Reynosa",
+      "fuente": "Milenio",
+      "fecha": 1796239140000,
+      "seccion": "mexico",
+      "titulo": "Celulares en México sonarán también por huracanes, lluvias y tsunamis",
+      "texto": "El sistema de alertas en celulares, que hasta ahora solo avisaba de sismos, se ampliará a huracanes, lluvias severas y tsunamis. Lo presentó la Coordinación Nacional de Protección Civil este miércoles en la conferencia matutina de la presidenta Claudia Sheinbaum.\n\nEl módulo de huracanes ya está listo y el de lluvias y tsunamis está en su etapa final. Habrá una alerta máxima con un sonido distinto al sísmico y avisos preventivos con tono normal; llegarán sin internet ni saldo a los teléfonos ubicados en las zonas de riesgo. La primera prueba nacional será en el Simulacro del 19 de marzo de 2027.",
+      "imagen": "https://cdn.milenio.com/uploads/media/2026/12/02/presidenta-claudia-sheinbaum-mostro-sonaran.jpg",
+      "link": "https://amp.milenio.com/politica/anuncian-nueva-alerta-celulares-huracanes-tsunamis-lluvias"
+    },
+    {
+      "id": "cmp-norona-minuto-silencio-michael-caine-senado",
+      "origen": "Cerebros",
+      "fuente": "El Universal",
+      "fecha": 1796238240000,
+      "seccion": "mexico",
+      "titulo": "El Senado guarda un minuto de silencio por Michael Caine",
+      "texto": "A petición de Gerardo Fernández Noroña, el pleno del Senado de la República guardó un minuto de silencio en memoria del actor británico Michael Caine, quien murió a los 93 años en su casa de Londres. El homenaje no estaba en el orden del día y la mesa directiva lo aceptó.\n\nNoroña recordó que la última publicación del actor en redes fue una condena a la situación en Palestina. Caine, ganador de dos premios Óscar y recordado por su papel de Alfred en la trilogía de Batman de Christopher Nolan, se había retirado de la actuación en 2023.",
+      "imagen": "https://www.eluniversal.com.mx/resizer/v2/Q3QZ2H3RO5CUPFZWKGY6XZEMYM.png?auth=1523fd89777f83c50839881cffa2ffd901900231f27b5902129d1ec653dd3235",
+      "link": "https://www.eluniversal.com.mx/nacion/senadores-rinden-minuto-de-silencio-en-memoria-de-michael-caine-norona-lo-recuerda-por-pronunciarse-contra-genocidio-palestino/"
+    },
+    {
+      "id": "cmp-tacit-audifonos-habla-silenciosa",
+      "origen": "Cerebros",
+      "fuente": "Unite.AI",
+      "fecha": 1796236740000,
+      "seccion": "ciencia",
+      "titulo": "Tacit presenta audífonos que convierten en texto palabras sin voz",
+      "texto": "La empresa Tacit salió a la luz con 93.5 millones de dólares de inversión y presentó sus audífonos Founder Edition, que transforman en texto las palabras que una persona solo articula con los labios, sin emitir sonido. El texto aparece en el teléfono o la computadora.\n\nPequeños sensores de radio en cada auricular detectan el movimiento de labios, lengua y mandíbula. Por ahora están en una beta cerrada con cientos de usuarios; en Estados Unidos se pueden apartar con un depósito reembolsable de 99 dólares y los envíos se esperan para otoño de 2027, una vez que la FCC autorice el dispositivo.",
+      "imagen": "https://www.unite.ai/wp-content/uploads/2026/12/tacit-unveils-silent-speech-headphones-for-private-ai-input.jpg",
+      "link": "https://www.unite.ai/tacit-unveils-silent-speech-headphones-for-private-ai-input/"
+    },
+    {
+      "id": "cmp-bobby-pulido-muro-refugio-santa-ana",
+      "origen": "City Reynosa",
+      "fuente": "KRGV",
+      "fecha": 1796236620000,
+      "seccion": "eeuu",
+      "titulo": "Bobby Pulido se une a la protesta contra el muro en el refugio Santa Ana",
+      "texto": "El cantante y congresista electo Bobby Pulido acompañó a ambientalistas y vecinos que se oponen a la construcción del muro fronterizo dentro del Refugio Nacional de Vida Silvestre Santa Ana, en Alamo, Texas, frente a Reynosa. En el lugar ya se colocaron estacas de madera que marcan el nuevo trazado.\n\nLa obra se desvió hacia el refugio después de que el Distrito de Riego No. 2 del condado Hidalgo demandó al gobierno federal por invadir sus terrenos. Pulido, que aún no asume el cargo, dijo que puede haber seguridad fronteriza sin dañar el refugio y que buscará alternativas desde el Congreso.",
+      "imagen": "https://dcer237tfveol.cloudfront.net/v2/Tihcsa0rPJODPF1zMmQq8wlPG-GzQF67hlYGaud1PNIOfYI75EJ2ZCSeQcW8preVPooMhCRZoUrK3RI14sTz6d2fiZz5Q8Ej-gEbOXlPnlvYatfhcCllFAgUFiln0G-iJFAF0zsihZAQKc8D9xalOM",
+      "link": "https://www.krgv.com/news/congressman-elect-bobby-pulido-joins-protest-against-border-wall-stakes-at-santa-ana-national-wildlife-refuge"
+    },
+    {
+      "id": "cmp-bad-bunny-spotify-wrapped-2026-quinta-vez",
+      "origen": "Cerebros",
+      "fuente": "Rolling Stone",
+      "fecha": 1796227980000,
+      "seccion": "pop",
+      "titulo": "Bad Bunny, el artista más escuchado de Spotify por quinta vez",
+      "texto": "Bad Bunny volvió a ser el artista más escuchado del mundo en Spotify en 2026, de acuerdo con el resumen anual Wrapped que la plataforma dio a conocer este 2 de diciembre. Superó los 19 mil 500 millones de reproducciones y se convirtió en el primer artista en encabezar la lista global en cinco años distintos.\n\nEl puertorriqueño ya había ganado el título en 2020, 2021, 2022 y 2025. Su disco 'DeBÍ TiRAR MáS FOToS' fue además el álbum más reproducido del año en el mundo. Detrás de él quedaron Drake, Taylor Swift, The Weeknd y BTS.",
+      "imagen": "https://www.rollingstone.com/wp-content/uploads/2026/12/Bad-bunny-spotify.jpg?w=1600&h=900&crop=1",
+      "link": "https://www.rollingstone.com/music/music-news/bad-bunny-spotify-wrapped-global-top-artist-2026-1235667965/"
+    },
+    {
+      "id": "cmp-fiyi-exporta-agua-sequia-el-nino",
+      "origen": "Cerebros",
+      "fuente": "AFP",
+      "fecha": 1796227620000,
+      "seccion": "mundo",
+      "titulo": "Fiyi exporta agua embotellada mientras la sequía seca sus ríos",
+      "texto": "Fiyi sigue exportando agua embotellada de lujo mientras una fuerte sequía ligada a El Niño deja sin agua potable a muchas de sus comunidades. El gobierno reconoce niveles críticos en la mayor parte de las islas, y habitantes reportan arroyos, ríos y pozos completamente secos.\n\nSegún datos del Banco Mundial, el país exportó más de 300 millones de litros en 2025, cantidad que alcanzaría para abastecer a los 100 mil habitantes de la capital, Suva, durante al menos dos años. Las embotelladoras pagan alrededor de 10 centavos de dólar por litro extraído, y críticos señalan que aportan pocos impuestos frente al daño que reciben las comunidades.",
+      "imagen": "https://media.zenfs.com/en/afp.com/73db4f079add98015947d40aaecd9cc0.jpg_up.jpg",
+      "link": "https://www.yahoo.com/news/world/articles/fiji-exports-luxury-water-even-025419202.html"
+    },
+    {
+      "id": "cmp-amanda-seyfried-solicita-divorcio-sadoski",
+      "origen": "Cerebros",
+      "fuente": "Fox News",
+      "fecha": 1796225160000,
+      "seccion": "hollywood",
+      "titulo": "Amanda Seyfried pide formalmente el divorcio de Thomas Sadoski",
+      "texto": "La actriz Amanda Seyfried presentó formalmente su solicitud de divorcio de Thomas Sadoski ante la Corte Suprema del condado de Nueva York. El trámite, registrado el lunes 30 de noviembre, aparece como un divorcio sin oposición, lo que indica que ambas partes están de acuerdo.\n\nLa pareja se casó en 2017 y tiene dos hijos. En septiembre anunciaron en un comunicado conjunto que llevaban un tiempo separados y que la decisión era lo correcto para su familia, tras casi diez años de matrimonio.",
+      "imagen": "https://entertainmentnow.com/wp-content/uploads/2026/11/GettyImages-2304180258-e1794469502947.jpg?quality=65&strip=all",
+      "link": "https://www.foxnews.com/entertainment/amanda-seyfried-files-divorce-thomas-sadoski-nearly-10-years-marriage"
+    },
+    {
+      "id": "cmp-spotify-wrapped-2026-audio-twin",
+      "origen": "Cerebros",
+      "fuente": "EDMTunes",
+      "fecha": 1796222280000,
+      "seccion": "pop",
+      "titulo": "Llega Spotify Wrapped 2026 y te empareja con un 'gemelo musical'",
+      "texto": "Spotify lanzó este 2 de diciembre su resumen anual Wrapped 2026, disponible para usuarios gratuitos y Premium en la app móvil y en spotify.com/wrapped. La novedad principal es Audio Twin, que empareja a cada persona con un usuario anónimo de otro país que tiene gustos parecidos.\n\nLa app muestra desde dónde escucha ese 'gemelo' y recomienda una de sus canciones más reproducidas, sin revelar su identidad ni permitir mensajes. Wrapped también estrena funciones como Sound Status, Listening Place y Time Machine, y repite Wrapped Party para comparar resultados con amigos.",
+      "imagen": "https://www.edmtunes.com/wp-content/uploads/2026/12/image-7.png",
+      "link": "https://www.edmtunes.com/2026/12/02/spotify-wrapped-2026/"
+    }
+  ]
+}
