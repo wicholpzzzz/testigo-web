@@ -17,6 +17,8 @@ export async function middleware(req) {
   if (LIBRES.some((r) => r.test(pathname))) return NextResponse.next();
   // Publicación automática: /api/auto valida su propia clave; /api/tarjeta pasa solo con firma HMAC válida.
   if (pathname === "/api/auto" || pathname === "/api/aviso" || pathname === "/api/vigilar") return NextResponse.next();
+  // Vista previa para la Oficina: solo dibuja noticias reales de hoy (ver app/api/vista).
+  if (pathname === "/api/vista") return NextResponse.next();
   if (pathname === "/api/tarjeta" && (await firmaValida(req.nextUrl.searchParams))) return NextResponse.next();
   const galleta = req.cookies.get("testigo")?.value;
   if (galleta && galleta === (await firma(clave))) return NextResponse.next();
