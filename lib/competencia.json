@@ -1,7 +1,40 @@
 {
-  "actualizado": "2026-12-03T20:00:50.420Z",
+  "actualizado": "2026-12-03T22:57:27.966Z",
   "nota": "Lo llena cada 2-3 horas la tarea 'testigo-competencia-hoy': noticias que Cerebros y City Reynosa publicaron, con titular y texto propios de TESTIGO y foto de un medio. Se muestran 36 h en el apartado 'Cerebros / City Reynosa'.",
   "notas": [
+    {
+      "id": "cmp-youtube-oscar-415-millones-2029",
+      "origen": "Cerebros",
+      "fuente": "Mundiario",
+      "fecha": 1796335980000,
+      "seccion": "hollywood",
+      "titulo": "YouTube pagará 415 millones de dólares por los Óscar de 2029 a 2033",
+      "texto": "YouTube desembolsará 415 millones de dólares por los derechos exclusivos y mundiales de la ceremonia del Óscar durante cinco años, de 2029 a 2033. La cifra, que equivale a unos 83 millones por año, salió a la luz en documentos financieros de la Academia de Hollywood.\n\nEl acuerdo se había anunciado en diciembre de 2025 sin revelar el monto. ABC, que ha transmitido la gala por medio siglo, conserva las ediciones de 2027 y 2028, por las que pagará 145 y 149.3 millones de dólares; con YouTube, la entrega se podrá ver gratis en buena parte del mundo.",
+      "imagen": "https://www.mundiario.com/media/mundiario/images/2026/12/03/2026120322514468267.jpg",
+      "link": "https://www.mundiario.com/cineseries/youtube-pagara-415-millones-dolares-transmitir-oscar/20261203225247456550.html"
+    },
+    {
+      "id": "cmp-tigres-yon-de-luisa-presidente",
+      "origen": "Cerebros",
+      "fuente": "Milenio",
+      "fecha": 1796324580000,
+      "seccion": "deportes",
+      "titulo": "Yon de Luisa es el nuevo presidente de Tigres",
+      "texto": "Tigres anunció este jueves a Yon de Luisa como nuevo presidente del club. El exdirigente de la Federación Mexicana de Futbol reportará directamente a Mauricio Doehner, presidente del comité de enlace entre Cemex y Sinergia Deportiva.\n\nDe Luisa releva a Carlos Emilio González, que duró unos cinco meses en el cargo, y es el tercer presidente felino en 2026. Su primera tarea será definir al director técnico para el próximo torneo, a días de que arranque la pretemporada.",
+      "imagen": "https://cdn.milenio.com/uploads/media/2026/12/03/yon-luisa-anunciado-oficialmente-presidente.jpg",
+      "link": "https://www.milenio.com/futbol/liga-mx/tigres-anuncia-a-yon-de-luisa-como-su-nuevo-presidente"
+    },
+    {
+      "id": "cmp-sheinbaum-denuncias-extorsion-valle-de-bravo",
+      "origen": "City Reynosa",
+      "fuente": "Político MX",
+      "fecha": 1796323440000,
+      "seccion": "mexico",
+      "titulo": "Sheinbaum dice que recibió en persona denuncias de extorsión en Valle de Bravo",
+      "texto": "La presidenta Claudia Sheinbaum afirmó en su conferencia matutina que empresarios y ciudadanos de Valle de Bravo le entregaron personalmente denuncias por extorsión, antes de la detención de la alcaldesa Michelle Núñez Ponce. Comparó el caso con el de Tequila, Jalisco, donde también recibió quejas que derivaron en una investigación.\n\nNúñez, de Morena, es una de las 13 personas entre funcionarios y exfuncionarios detenidas en el Estado de México por presunta extorsión. Sheinbaum sostuvo que la investigación llevaba tiempo en curso y que Morena no puede servir de paraguas para actos ilegales.",
+      "imagen": "https://politicomx-politicomx-prod.web.arc-cdn.net/resizer/v2/D4S5MCEUGZFQXPVLAPWPKMQCXM.jpg?auth=4e9ea5fa09193d5778caeacd465494054b04b8837f5354941c8f7f8db8383671",
+      "link": "https://politico.mx/2026/12/03/me-hicieron-denuncias-personalmente-sheinbaum-sobre-alcaldesa-de-valle-de-bravo/"
+    },
     {
       "id": "cmp-fifa-players-council-gundogan",
       "origen": "Cerebros",
