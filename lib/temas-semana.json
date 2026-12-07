@@ -1,18 +1,18 @@
 {
-  "semana": "2026-11-30",
-  "nota": "Lo llena cada lunes la tarea 'testigo-estudio-semanal'. Temas de Google Trends MX (23-30 nov) y lo que viene (semifinales Liga MX 2-6 dic, frentes frios, aguinaldo). Facebook no se pudo leer esta semana. Un tema con \"seccion\" solo cuenta en ese turno.",
+  "semana": "2026-12-07",
+  "nota": "Lo llena cada lunes la tarea 'testigo-estudio-semanal'. Temas de Google Trends MX (30 nov-7 dic), de lo que mas reaccion tuvo en Cerebros y City Reynosa, y lo que viene (final Liga MX 10 y 13 dic, salario minimo 2027, Virgen de Guadalupe, frentes frios). Un tema con \"seccion\" solo cuenta en ese turno.",
   "temas": [
-    {"tema": "Semifinales Liga MX", "palabras": ["semifinal", "semifinales", "liguilla", "chivas", "monterrey", "rayados", "cruz azul", "toluca"], "peso": 2, "seccion": "deportes"},
-    {"tema": "Frentes frios / nieve", "palabras": ["frente frio", "nevada", "aguanieve", "heladas", "masa de aire polar", "evento de norte", "tormenta invernal"], "peso": 2},
-    {"tema": "Sismos", "palabras": ["sismo", "temblor", "sismologico", "alerta sismica", "tsunami"], "peso": 1.5},
-    {"tema": "Aguinaldo y pagos de diciembre", "palabras": ["aguinaldo", "pension imss", "pension issste", "pension bienestar"], "peso": 1.5},
-    {"tema": "Banco Azteca / Salinas Pliego", "palabras": ["banco azteca", "salinas pliego", "grupo salinas"], "peso": 1},
-    {"tema": "Popocatepetl", "palabras": ["popocatepetl", "iztaccihuatl", "paso de cortes"], "peso": 1},
-    {"tema": "Martinoli / America", "palabras": ["martinoli", "almada", "club america"], "peso": 1, "seccion": "deportes"},
-    {"tema": "Mexico Sub-17", "palabras": ["sub-17", "sub 17", "mundial sub-17"], "peso": 1, "seccion": "deportes"},
-    {"tema": "NFL semana 13", "palabras": ["49ers", "seahawks", "raiders", "browns", "cowboys", "chiefs"], "peso": 1, "seccion": "deportes"},
-    {"tema": "Virgen de Guadalupe", "palabras": ["virgen de guadalupe", "basilica", "peregrinacion", "peregrinos"], "peso": 1},
-    {"tema": "Famosos de la semana", "palabras": ["alejandra guzman", "ximena santaolalla", "javier lozano", "michael schumacher", "nathan fielder"], "peso": 1},
-    {"tema": "Estrenos de diciembre", "palabras": ["avengers", "doomsday", "jumanji", "dune"], "peso": 0.5, "seccion": "pop"}
+    {"tema": "Final Liga MX", "palabras": ["final de ida", "final de vuelta", "gran final", "chivas", "guadalajara", "cruz azul", "estadio akron", "liguilla"], "peso": 2, "seccion": "deportes"},
+    {"tema": "Salario minimo 2027", "palabras": ["salario minimo", "zona libre de la frontera", "conasami", "jornada laboral"], "peso": 2},
+    {"tema": "Aguinaldo y pagos de diciembre", "palabras": ["aguinaldo", "pension bienestar", "pension imss", "viudez", "beca benito juarez", "beca rita cetina", "tarjeta rosa"], "peso": 1.5},
+    {"tema": "Virgen de Guadalupe", "palabras": ["virgen de guadalupe", "basilica", "peregrinacion", "peregrinos", "guadalupanos", "mañanitas"], "peso": 1.5},
+    {"tema": "Frentes frios", "palabras": ["frente frio", "heladas", "aguanieve", "masa de aire", "evento de norte", "contingencia ambiental"], "peso": 1.5},
+    {"tema": "Polemica arbitral", "palabras": ["fidel ambriz", "faitelson", "arbitraje", "almeyda", "expulsion"], "peso": 1.5, "seccion": "deportes"},
+    {"tema": "Reynosa servicio y sucesos", "palabras": ["comapa", "pino navideño", "volcadura", "puente internacional", "rio bravo", "ciudad madero"], "peso": 1.5},
+    {"tema": "Estrenos y premios", "palabras": ["avengers", "doomsday", "golden globes", "globos de oro", "spider-verse"], "peso": 1, "seccion": "pop"},
+    {"tema": "Conciertos y boletos", "palabras": ["ticketmaster", "backstreet boys", "preventa", "karol g", "joy huerta"], "peso": 1, "seccion": "pop"},
+    {"tema": "NFL semana 14", "palabras": ["steelers", "texans", "patriots", "vikings", "chiefs", "cowboys"], "peso": 1, "seccion": "deportes"},
+    {"tema": "Alvarez Puga / red de facturas", "palabras": ["alvarez puga", "gomez mont", "factureras", "monreal"], "peso": 1},
+    {"tema": "Famosos de la semana", "palabras": ["delia casanova", "mansion vip", "juanpa zurita", "quien es la mascara"], "peso": 0.5}
   ]
 }
