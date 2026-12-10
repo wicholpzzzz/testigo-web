@@ -12,6 +12,28 @@ import { tendencias } from "../../../lib/tendencias";
 import { textoPublicacion } from "../../../lib/resumen";
 import { firmar, claveAuto } from "../../../lib/firma";
 import { ultimoError, ultimoProveedor, redactar, modelosGemini } from "../../../lib/redactar";
+import { mismoTitular, mismoTexto } from "../../../lib/duplicados";
+import { COMERCIAL } from "../../../lib/limpiar";
+
+// Memoria de lo ya publicado (10-dic-2026): cada nota elegida se anota en un canal ntfy aparte
+// (NTFY_TEMA + "-publicadas", nadie lo sigue, así que no suena el celular). ntfy guarda 12 h: basta para
+// no repetir una noticia el mismo día aunque otro medio la vuelva a sacar o Reynosa caiga a México.
+const canalPublicadas = () => {
+  const t = (process.env.NTFY_TEMA || "").trim();
+  return t ? `${t}-publicadas` : "";
+};
+async function yaPublicadas() {
+  const c = canalPublicadas();
+  if (!c) return [];
+  const txt = await fetch(`https://ntfy.sh/${encodeURIComponent(c)}/json?poll=1&since=12h`, { signal: AbortSignal.timeout(8000), cache: "no-store" })
+    .then((r) => (r.ok ? r.text() : "")).catch(() => "");
+  return txt.split(/\r?\n/).map((l) => { try { return JSON.parse(JSON.parse(l).message || "null"); } catch { return null; } }).filter((x) => x && x.titulo);
+}
+async function anotarPublicada(n, titulo, texto) {
+  const c = canalPublicadas();
+  if (!c) return;
+  await fetch(`https://ntfy.sh/${encodeURIComponent(c)}`, { method: "POST", body: JSON.stringify({ id: n.id, titulo: titulo || n.titulo, texto: String(texto || "").slice(0, 400) }), signal: AbortSignal.timeout(8000) }).catch(() => null);
+}
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 300; // leer ~30 medios, traducir y comprobar fotos puede pasar de 60 s en frío
@@ -70,12 +92,15 @@ export async function GET(req) {
   let seccion = q.get("seccion") || ORDEN[turno];
   let desde = ahora - ventanaHoras(turno) * 3600e3;
 
-  const [noticias, trends] = await Promise.all([obtenerNoticias({}), tendencias()]);
-  let ranking = masSonadas(noticias, seccion, desde, trends);
+  const [noticias, trends, publicadas] = await Promise.all([obtenerNoticias({}), tendencias(), yaPublicadas()]);
+  // Fuera lo que ya salió en las últimas 12 h (mismo id o mismo tema) y las notas comerciales.
+  const repetida = (n) => publicadas.some((p) => p.id === n.id || mismoTitular(p.titulo, n.titulo));
+  const sirve = (x) => !COMERCIAL.test(x.n.titulo) && !repetida(x.n);
+  let ranking = masSonadas(noticias, seccion, desde, trends).filter(sirve);
   if (!ranking.length && seccion === "reynosa") {
     seccion = "mexico";
     desde = ahora - 6 * 3600e3;
-    ranking = masSonadas(noticias, seccion, desde, trends);
+    ranking = masSonadas(noticias, seccion, desde, trends).filter(sirve);
   }
   if (!ranking.length) return Response.json({ publicar: false, motivo: `sin noticias de ${seccion} con foto` });
   // La primera del ranking cuyo titular quede bien: si pregunta algo, el texto lo responde
@@ -94,7 +119,9 @@ export async function GET(req) {
     const rev = await fotoRevisada(cand.n);
     if (rev?.ninguna) continue;
     const pub = await textoPublicacion(cand.n);
-    if (!pub.titulo) continue;
+    if (!pub.titulo || (pub.texto || "").trim().length < 20) continue; // nunca publicar sin texto
+    if (publicadas.some((p) => p.texto && mismoTexto(p.texto, pub.texto))) continue; // misma historia con otro titular
+    if (COMERCIAL.test(pub.texto) && /walmart|amazon|didi|rappi|uber eats|samsung|liverpool|coppel|elektra|soriana|mercado libre|oxxo|cin[eé]polis|cinemex/i.test(pub.texto)) continue;
     const p = new URLSearchParams({ t: pub.titulo, s: cand.n.seccion, i: rev?.imagen || cand.n.imagen || "", l: rev?.imagen ? "" : cand.n.link, e: cand.n.etiqueta || "", id: cand.n.id });
     if (rev?.imagen2) p.set("i2", rev.imagen2);
     p.set("firma", await firmar(p));
@@ -114,6 +141,8 @@ export async function GET(req) {
   elegido ||= grande || primera;
   if (!elegido) return Response.json({ publicar: false, motivo: "ninguna nota del turno tiene foto real y titular válido" });
   const { n, medios, tendencia, competencia, texto, titulo, via, imagen } = elegido;
+  // Se anota como publicada solo en las llamadas reales de Make (no en pruebas con ?ver=1, ?turno= o ?seccion=).
+  if (q.get("ver") !== "1" && q.get("turno") == null && q.get("seccion") == null) await anotarPublicada(n, titulo, texto);
 
   return Response.json({
     publicar: true,
