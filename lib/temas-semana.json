@@ -1,18 +1,18 @@
 {
-  "semana": "2026-12-07",
-  "nota": "Lo llena cada lunes la tarea 'testigo-estudio-semanal'. Temas de Google Trends MX (30 nov-7 dic), de lo que mas reaccion tuvo en Cerebros y City Reynosa, y lo que viene (final Liga MX 10 y 13 dic, salario minimo 2027, Virgen de Guadalupe, frentes frios). Un tema con \"seccion\" solo cuenta en ese turno.",
+  "semana": "2026-12-10",
+  "nota": "Lo llena cada lunes la tarea 'testigo-estudio-semanal'. Corrida manual del jueves 10-dic: temas de Google Trends MX (3-10 dic) y lo que viene (final Liga MX 10 y 13 dic, Virgen de Guadalupe, Luis Miguel 2027, Avengers/Duna 17 dic). Facebook sin sesion: no hubo datos de competencia. Un tema con \"seccion\" solo cuenta en ese turno.",
   "temas": [
-    {"tema": "Final Liga MX", "palabras": ["final de ida", "final de vuelta", "gran final", "chivas", "guadalajara", "cruz azul", "estadio akron", "liguilla"], "peso": 2, "seccion": "deportes"},
-    {"tema": "Salario minimo 2027", "palabras": ["salario minimo", "zona libre de la frontera", "conasami", "jornada laboral"], "peso": 2},
-    {"tema": "Aguinaldo y pagos de diciembre", "palabras": ["aguinaldo", "pension bienestar", "pension imss", "viudez", "beca benito juarez", "beca rita cetina", "tarjeta rosa"], "peso": 1.5},
+    {"tema": "Final Liga MX", "palabras": ["final de ida", "final de vuelta", "gran final", "chivas", "guadalajara", "cruz azul", "estadio akron", "estadio banorte", "campeon"], "peso": 2, "seccion": "deportes"},
+    {"tema": "Liga MX Femenil", "palabras": ["chivas femenil", "rayadas", "liga mx femenil", "final femenil"], "peso": 1.5, "seccion": "deportes"},
+    {"tema": "Toluca tras Doha", "palabras": ["toluca", "palmeiras", "copa intercontinental", "turco mohamed", "antonio mohamed", "derbi de las americas"], "peso": 1.5, "seccion": "deportes"},
+    {"tema": "Becas y pagos de diciembre", "palabras": ["beca benito juarez", "beca rita cetina", "pension bienestar", "aguinaldo", "calendario de pagos", "tarjeta rosa"], "peso": 2},
     {"tema": "Virgen de Guadalupe", "palabras": ["virgen de guadalupe", "basilica", "peregrinacion", "peregrinos", "guadalupanos", "mañanitas"], "peso": 1.5},
-    {"tema": "Frentes frios", "palabras": ["frente frio", "heladas", "aguanieve", "masa de aire", "evento de norte", "contingencia ambiental"], "peso": 1.5},
-    {"tema": "Polemica arbitral", "palabras": ["fidel ambriz", "faitelson", "arbitraje", "almeyda", "expulsion"], "peso": 1.5, "seccion": "deportes"},
-    {"tema": "Reynosa servicio y sucesos", "palabras": ["comapa", "pino navideño", "volcadura", "puente internacional", "rio bravo", "ciudad madero"], "peso": 1.5},
-    {"tema": "Estrenos y premios", "palabras": ["avengers", "doomsday", "golden globes", "globos de oro", "spider-verse"], "peso": 1, "seccion": "pop"},
-    {"tema": "Conciertos y boletos", "palabras": ["ticketmaster", "backstreet boys", "preventa", "karol g", "joy huerta"], "peso": 1, "seccion": "pop"},
-    {"tema": "NFL semana 14", "palabras": ["steelers", "texans", "patriots", "vikings", "chiefs", "cowboys"], "peso": 1, "seccion": "deportes"},
-    {"tema": "Alvarez Puga / red de facturas", "palabras": ["alvarez puga", "gomez mont", "factureras", "monreal"], "peso": 1},
-    {"tema": "Famosos de la semana", "palabras": ["delia casanova", "mansion vip", "juanpa zurita", "quien es la mascara"], "peso": 0.5}
+    {"tema": "Frio y contingencia", "palabras": ["frente frio", "masa de aire", "heladas", "hoy no circula", "contingencia ambiental", "aguanieve"], "peso": 1.5},
+    {"tema": "Luis Miguel 2027", "palabras": ["luis miguel", "funticket", "paloma cuevas", "estadio gnp", "profeco"], "peso": 1.5, "seccion": "pop"},
+    {"tema": "Champions League", "palabras": ["real madrid", "arsenal", "barcelona", "manchester city", "champions league"], "peso": 1, "seccion": "deportes"},
+    {"tema": "Estrenos y premios", "palabras": ["avengers", "doomsday", "duna", "game awards", "gta vi", "golden globes", "globos de oro"], "peso": 1, "seccion": "pop"},
+    {"tema": "Reynosa servicio y sucesos", "palabras": ["comapa", "reynosa", "puente internacional", "volcadura", "rio bravo", "matamoros"], "peso": 1.5},
+    {"tema": "Famosos de la semana", "palabras": ["laura bozzo", "ines gomez mont", "florence cassez", "keira knightley", "tucanes de tijuana"], "peso": 0.5},
+    {"tema": "NFL semana 15", "palabras": ["cowboys", "dak prescott", "tyreek hill", "chiefs", "steelers"], "peso": 0.5, "seccion": "deportes"}
   ]
 }
