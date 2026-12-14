@@ -1,18 +1,18 @@
 {
-  "semana": "2026-12-10",
-  "nota": "Lo llena cada lunes la tarea 'testigo-estudio-semanal'. Corrida manual del jueves 10-dic: temas de Google Trends MX (3-10 dic) y lo que viene (final Liga MX 10 y 13 dic, Virgen de Guadalupe, Luis Miguel 2027, Avengers/Duna 17 dic). Facebook sin sesion: no hubo datos de competencia. Un tema con \"seccion\" solo cuenta en ese turno.",
+  "semana": "2026-12-14",
+  "nota": "Lo llena cada lunes la tarea 'testigo-estudio-semanal'. Corrida del lunes 14-dic: Google Trends MX (7-14 dic) y lo que viene (Cruz Azul bicampeon, final Intercontinental 16 dic, aguinaldo antes del 20, Avengers 17 dic, frente frio 13). Facebook sin sesion: no hubo datos de competencia. Un tema con \"seccion\" solo cuenta en ese turno.",
   "temas": [
-    {"tema": "Final Liga MX", "palabras": ["final de ida", "final de vuelta", "gran final", "chivas", "guadalajara", "cruz azul", "estadio akron", "estadio banorte", "campeon"], "peso": 2, "seccion": "deportes"},
-    {"tema": "Liga MX Femenil", "palabras": ["chivas femenil", "rayadas", "liga mx femenil", "final femenil"], "peso": 1.5, "seccion": "deportes"},
-    {"tema": "Toluca tras Doha", "palabras": ["toluca", "palmeiras", "copa intercontinental", "turco mohamed", "antonio mohamed", "derbi de las americas"], "peso": 1.5, "seccion": "deportes"},
-    {"tema": "Becas y pagos de diciembre", "palabras": ["beca benito juarez", "beca rita cetina", "pension bienestar", "aguinaldo", "calendario de pagos", "tarjeta rosa"], "peso": 2},
-    {"tema": "Virgen de Guadalupe", "palabras": ["virgen de guadalupe", "basilica", "peregrinacion", "peregrinos", "guadalupanos", "mañanitas"], "peso": 1.5},
-    {"tema": "Frio y contingencia", "palabras": ["frente frio", "masa de aire", "heladas", "hoy no circula", "contingencia ambiental", "aguanieve"], "peso": 1.5},
-    {"tema": "Luis Miguel 2027", "palabras": ["luis miguel", "funticket", "paloma cuevas", "estadio gnp", "profeco"], "peso": 1.5, "seccion": "pop"},
-    {"tema": "Champions League", "palabras": ["real madrid", "arsenal", "barcelona", "manchester city", "champions league"], "peso": 1, "seccion": "deportes"},
-    {"tema": "Estrenos y premios", "palabras": ["avengers", "doomsday", "duna", "game awards", "gta vi", "golden globes", "globos de oro"], "peso": 1, "seccion": "pop"},
+    {"tema": "Cruz Azul bicampeon", "palabras": ["cruz azul", "bicampeon", "bicampeonato", "joel huiqui", "andres gudiño", "piojo alvarado", "hugo camberos", "willer ditta", "chivas"], "peso": 2, "seccion": "deportes"},
+    {"tema": "Aguinaldo y tu dinero", "palabras": ["aguinaldo", "profedet", "profeco", "fraude", "beca benito juarez", "pension bienestar", "calendario de pagos"], "peso": 2},
+    {"tema": "Futbol europeo", "palabras": ["real madrid", "barcelona", "arsenal", "manchester city", "chelsea", "osasuna", "atletico de madrid", "champions league"], "peso": 1.5, "seccion": "deportes"},
+    {"tema": "Final Intercontinental", "palabras": ["copa intercontinental", "psg", "mamelodi sundowns", "palmeiras", "doha"], "peso": 1, "seccion": "deportes"},
+    {"tema": "Liga MX Femenil", "palabras": ["liga mx femenil", "pumas femenil", "america femenil", "chivas femenil", "rayadas", "final femenil"], "peso": 1.5, "seccion": "deportes"},
+    {"tema": "Frio y servicio", "palabras": ["frente frio", "heladas", "hoy no circula", "contingencia ambiental", "sismo", "temblor", "epicentro", "falla de whatsapp", "whatsapp"], "peso": 1.5},
     {"tema": "Reynosa servicio y sucesos", "palabras": ["comapa", "reynosa", "puente internacional", "volcadura", "rio bravo", "matamoros"], "peso": 1.5},
-    {"tema": "Famosos de la semana", "palabras": ["laura bozzo", "ines gomez mont", "florence cassez", "keira knightley", "tucanes de tijuana"], "peso": 0.5},
-    {"tema": "NFL semana 15", "palabras": ["cowboys", "dak prescott", "tyreek hill", "chiefs", "steelers"], "peso": 0.5, "seccion": "deportes"}
+    {"tema": "Avengers y estrenos", "palabras": ["avengers", "doomsday", "marvel", "globos de oro", "la odisea"], "peso": 1, "seccion": "pop"},
+    {"tema": "Realities y famosos", "palabras": ["mansion vip", "kim shantal", "quien es la mascara", "carlos rivera", "laura bozzo", "luis miguel"], "peso": 1, "seccion": "pop"},
+    {"tema": "Posadas y Navidad", "palabras": ["posadas", "posada", "navidad", "nochebuena", "solsticio", "geminidas"], "peso": 1},
+    {"tema": "Toluca y tecnicos", "palabras": ["toluca", "antonio mohamed", "diego alonso", "matias almeyda"], "peso": 0.5, "seccion": "deportes"},
+    {"tema": "NFL y UFC", "palabras": ["packers", "bills", "chiefs", "cowboys", "diego lopes", "charles oliveira", "ufc"], "peso": 0.5, "seccion": "deportes"}
   ]
 }
