@@ -1,5 +1,83 @@
 {
-  "actualizado": "2026-12-16T14:53:05.528Z",
+  "actualizado": "2026-12-18T17:59:44.123Z",
   "nota": "Lo llena cada 2-3 horas la tarea 'testigo-competencia-hoy': noticias que Cerebros y City Reynosa publicaron, con titular y texto propios de TESTIGO y foto de un medio. Se muestran 36 h en el apartado 'Cerebros / City Reynosa'.",
-  "notas": []
+  "notas": [
+    {
+      "id": "cmp-vuelca-autobus-autopista-reynosa-general-bravo",
+      "origen": "City Reynosa",
+      "fuente": "El Horizonte",
+      "fecha": 1797615120000,
+      "seccion": "reynosa",
+      "titulo": "Vuelca autobús que venía de Estados Unidos en la autopista a Reynosa",
+      "texto": "Un autobús de pasajeros procedente de Estados Unidos se salió del camino y volcó la madrugada de este viernes en la autopista Reynosa-Monterrey, a la altura del kilómetro 181, en General Bravo, Nuevo León. Los primeros reportes hablan de 11 personas trasladadas en condición estable a hospitales de Reynosa; otros medios elevan la cifra a más de 30 lesionados.\n\nEl accidente se reportó alrededor de la 1:40 de la mañana, en el sentido de Reynosa hacia Monterrey. Acudieron Protección Civil de General Bravo y paramédicos de la Cruz Roja de Tamaulipas, y la circulación se cerró durante las maniobras. Todavía no se informa qué provocó la volcadura.",
+      "imagen": "https://d6isf1yxni2j5.cloudfront.net/vuelca_autobus_7e52688050.jpeg",
+      "link": "https://www.elhorizonte.mx/nuevoleon/vuelca-autobus-en-autopista-a-reynosa-en-general-bravo/1770779719"
+    },
+    {
+      "id": "cmp-iphone-18-modulo-camaras-maqueta",
+      "origen": "Cerebros",
+      "fuente": "9to5Mac",
+      "fecha": 1797613620000,
+      "seccion": "ciencia",
+      "titulo": "Filtran maquetas del iPhone 18 sin el módulo de cámaras en forma de píldora",
+      "texto": "Las maquetas del iPhone 18 difundidas esta semana por Vadim Yuryev muestran un cambio en la parte trasera: desaparece la base alargada que une las cámaras y los dos lentes quedan separados sobre un panel de vidrio plano. Los lentes, eso sí, siguen sobresaliendo del cuerpo del teléfono.\n\nTambién cambiarían el micrófono y el flash. Según la misma filtración, el iPhone 18e, más económico, tendría Dynamic Island y pantalla de 6.3 pulgadas. Se espera que Apple presente ambos modelos a principios de 2027; la empresa no ha confirmado nada, así que el diseño final podría ser distinto.",
+      "imagen": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/HZxySAqagAA_oBl.webp?resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/18/iphone-18-iphone-air-2-dummy-leaks/"
+    },
+    {
+      "id": "cmp-new-yorker-portada-robot-libro-metro",
+      "origen": "Cerebros",
+      "fuente": "Kottke",
+      "fecha": 1797610140000,
+      "seccion": "eeuu",
+      "titulo": "The New Yorker pone en portada a un robot leyendo entre celulares",
+      "texto": "La revista The New Yorker publicó una portada en la que un robot lee un libro en un vagón del metro mientras los pasajeros a su alrededor miran el celular. La ilustración aparece en la edición fechada el 14 de diciembre de 2026.\n\nEl autor es Edward Sorel, de 97 años, quien suma 49 portadas para la revista desde 1992. En una entrevista sobre este trabajo, el dibujante atribuyó a las computadoras la mayor parte de los cambios que ha visto en casi un siglo y opinó que acabaron con los impresos y con el cine.",
+      "imagen": "https://kottke.org/images/posts/01/editor-1796749772-426c6e7e.jpg",
+      "link": "https://kottke.org/26/12/are-the-bots-the-only-ones-reading-books-these-days"
+    },
+    {
+      "id": "cmp-guinness-pele-cristiano-ronaldo-mil-goles",
+      "origen": "Cerebros",
+      "fuente": "Bolavip",
+      "fecha": 1797608760000,
+      "seccion": "deportes",
+      "titulo": "Guinness reconoce a Pelé con 1,279 goles y reabre el debate por CR7",
+      "texto": "Una publicación antigua de Guinness World Records volvió a circular en redes justo cuando Cristiano Ronaldo se acerca a los mil goles. El organismo le reconoce a Pelé 1,279 anotaciones, por lo que el portugués no sería el primero en llegar a esa cifra.\n\nLa diferencia está en cómo se cuenta: la IFFHS solo toma en cuenta partidos oficiales y ahí Cristiano es líder histórico con 991 goles, mientras que aficionados señalan que el total del brasileño incluye amistosos. El delantero del Al Nassr llegó a ese número con un doblete en el triunfo 4-2 sobre el Al Fayha.",
+      "imagen": "https://queretaro.quadratin.com.mx/www/wp-content/uploads/2026/12/939651198_1010872088312667_3352649324628931903_n.jpg",
+      "link": "https://bolavip.com/en/soccer/guinness-world-records-could-alter-cristiano-ronaldos-pursuit-of-soccers-all-time-scoring-title"
+    },
+    {
+      "id": "cmp-chatgpt-apple-watch-dots",
+      "origen": "Cerebros",
+      "fuente": "Applesfera",
+      "fecha": 1797604860000,
+      "seccion": "ciencia",
+      "titulo": "ChatGPT llega al Apple Watch con sus agentes Dots",
+      "texto": "OpenAI lanzó una versión de ChatGPT para el Apple Watch, enfocada en los Dots, sus agentes de inteligencia artificial. Desde el reloj se pueden leer los mensajes que envían, dictarles respuestas y hablar con ellos por voz, mientras siguen trabajando en segundo plano en las tareas encargadas.\n\nLa aplicación se instala sola si ya está en el iPhone y requiere watchOS 26 o una versión posterior. Para usar los Dots hace falta una suscripción Plus, Pro o Business de ChatGPT.",
+      "imagen": "https://i.blogs.es/d787f5/dots-chatgpt-apple-watch/1366_2000.jpeg",
+      "link": "https://www.applesfera.com/aplicaciones-watchos/chatgpt-acaba-colar-su-mejor-ia-apple-watch-mejor-que-puede-eclipsar-a-siri"
+    },
+    {
+      "id": "cmp-tigres-del-norte-mananera-sheinbaum-dia-migrante",
+      "origen": "Cerebros",
+      "fuente": "López-Dóriga Digital",
+      "fecha": 1797604080000,
+      "seccion": "mexico",
+      "titulo": "Los Tigres del Norte cantan en la mañanera por el Día del Migrante",
+      "texto": "Los Tigres del Norte fueron los invitados de la presidenta Claudia Sheinbaum este viernes en Palacio Nacional, en una conferencia dedicada al Día Internacional del Migrante. El grupo cerró con fragmentos de \"Somos más americanos\", \"México sigue de pie\" y \"La jaula de oro\", y no hubo sesión de preguntas.\n\nLos músicos contaron cómo fue llegar a Estados Unidos y hablaron de la discriminación que enfrentan los migrantes. Sheinbaum recordó que cerca de 40 millones de mexicanos viven en ese país y anunció que en 2027 habrá varios días de homenaje a la agrupación.",
+      "imagen": "https://lopezdoriga.com/wp-content/uploads/2026/12/los-tigres-del-norte-en-la-mananera-del-pueblo.jpg",
+      "link": "https://lopezdoriga.com/entretenimiento/los-tigres-del-norte-se-presentan-mananera-sheinbaum-somos-discriminados-acusan/"
+    },
+    {
+      "id": "cmp-zelda-pelicula-nintendo-direct-22-diciembre",
+      "origen": "Cerebros",
+      "fuente": "MeriStation",
+      "fecha": 1797603180000,
+      "seccion": "pop",
+      "titulo": "Nintendo mostrará la película de Zelda este martes 22 de diciembre",
+      "texto": "Nintendo anunció una transmisión especial dedicada a la película de acción real de The Legend of Zelda. Será el martes 22 de diciembre a las 8:00 de la mañana, hora del centro de México, con Shigeru Miyamoto como presentador. La compañía prometió imágenes del filme, y medios especializados esperan ver ahí el primer tráiler.\n\nBo Bragason interpreta a Zelda y Benjamin Evan Ainsworth a Link, bajo la dirección de Wes Ball. La cinta, producida por Nintendo con Sony Pictures, tiene su estreno previsto para el 30 de abril de 2027.",
+      "imagen": "https://img.asmedia.epimg.net/resizer/v2/UCYNSSRZYBA43NUZXVGZRUGHYQ.jpg?auth=c8c6eaaa491f9260db526ec227d1957fa70984e20bdc7036feec9b5a251fedb7&width=1472&height=828&smart=true",
+      "link": "https://as.com/meristation/noticias/anunciado-nintendo-direct-de-the-legend-of-zelda-la-pelicula-de-la-saga-fecha-hora-y-como-ver-f202612-n/"
+    }
+  ]
 }
