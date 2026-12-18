@@ -1,7 +1,95 @@
 {
-  "actualizado": "2026-12-18T17:59:44.123Z",
+  "actualizado": "2026-12-18T22:37:38.936Z",
   "nota": "Lo llena cada 2-3 horas la tarea 'testigo-competencia-hoy': noticias que Cerebros y City Reynosa publicaron, con titular y texto propios de TESTIGO y foto de un medio. Se muestran 36 h en el apartado 'Cerebros / City Reynosa'.",
   "notas": [
+    {
+      "id": "cmp-luigi-mangione-35-anos-prision",
+      "origen": "Cerebros",
+      "fuente": "NBC News",
+      "fecha": 1797631320000,
+      "seccion": "eeuu",
+      "titulo": "Condenan a Luigi Mangione a más de 35 años de prisión federal",
+      "texto": "La jueza federal Margaret Garnett condenó este viernes en Manhattan a Luigi Mangione, de 28 años, a 425 meses de prisión, es decir, 35 años y cinco meses, por el asesinato de Brian Thompson, director ejecutivo de UnitedHealthcare. Al salir tendrá además cinco años de libertad supervisada.\n\nMangione se declaró culpable en agosto de dos cargos federales de acoso con resultado de muerte por el ataque a tiros del 4 de diciembre de 2024 en Nueva York. La fiscalía y la familia de la víctima pedían cadena perpetua; la defensa, no más de 25 años. Durante la audiencia volvió a disculparse con la familia Thompson. Todavía tiene pendiente el proceso estatal en Nueva York.",
+      "imagen": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261210-Luigi-Mangione-ew-321p-ff75fe.jpg",
+      "link": "https://www.nbcnews.com/news/us-news/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-rcna614576"
+    },
+    {
+      "id": "cmp-cinemex-rancheritos-con-queso",
+      "origen": "Cerebros",
+      "fuente": "POSTA México",
+      "fecha": 1797630960000,
+      "seccion": "mexico",
+      "titulo": "Cinemex venderá Rancheritos con queso en sus dulcerías",
+      "texto": "Cinemex anunció que sus dulcerías tendrán Rancheritos con queso, una opción para cambiar los nachos de siempre. Cada orden trae dos bolsas de 52 gramos y una porción de 105 gramos de queso; la imagen promocional los muestra con rodajas de jalapeño.\n\nLa cadena no publicó un precio y pide consultarlo en cada complejo. La botana llega junto con el estreno de Avengers: Doomsday, para el que también puso a la venta palomeras y vasos coleccionables.",
+      "imagen": "https://blob.posta.com.mx/images/2026/12/17/cinemex-cambia-los-nachos-por-rancheritos-con-queso-para-recibir-a-avengers-doomsday-12010915-focus-0-0-1200-675.webp",
+      "link": "https://www.posta.com.mx/share/cinemex-cambia-los-nachos-por-rancheritos-con-queso-para-recibir-a-avengers-doomsday/vl2292343"
+    },
+    {
+      "id": "cmp-uif-bloquea-1800-millones-nuevo-leon",
+      "origen": "Cerebros",
+      "fuente": "Excélsior",
+      "fecha": 1797625800000,
+      "seccion": "mexico",
+      "titulo": "La UIF bloquea más de 1,800 millones de pesos por caso Nuevo León",
+      "texto": "La Unidad de Inteligencia Financiera inmovilizó más de 1,800 millones de pesos de cuatro personas, dos físicas y dos morales, relacionadas con presuntas irregularidades en el manejo de recursos públicos en Nuevo León. Hacienda informó que están en la Lista de Personas Bloqueadas a solicitud de la Auditoría Superior de la Federación.\n\nLa dependencia aclaró que la medida es preventiva y no significa que haya una responsabilidad definitiva. Un día antes, el gobernador Samuel García aseguró que obtuvo una suspensión judicial contra el bloqueo de cuentas, y sostiene que los contratos señalados por la Auditoría ya habían sido investigados por la fiscalía estatal.",
+      "imagen": "https://imagenes.excelsior.com.mx/files/og_thumbnail/uploads/2026/12/09/6b1993c85fc2c.jpeg",
+      "link": "https://www.excelsior.com.mx/nacional/uif-inmoviliza-1800-mdp-nuevo-leon-lista-personas-bloqueadas-asf"
+    },
+    {
+      "id": "cmp-messi-historia-cuatro-anos-qatar",
+      "origen": "Cerebros",
+      "fuente": "La Gaceta",
+      "fecha": 1797625260000,
+      "seccion": "deportes",
+      "titulo": "Messi recuerda con tres estrellas los cuatro años del título en Qatar",
+      "texto": "Lionel Messi compartió este viernes en sus historias de Instagram la foto en la que levanta la Copa del Mundo en el estadio Lusail, a cuatro años de la final de Qatar 2022. No escribió ningún mensaje: solo agregó tres estrellas, una por cada título mundial de Argentina.\n\nLa imagen es la misma que publicó el 18 de diciembre de 2022, después de vencer a Francia en penales tras el 3-3. Es el primer aniversario desde que Argentina perdió la final del Mundial 2026 ante España, por 1-0 en tiempo extra. Esta semana, Messi también recibió su tercer premio consecutivo al Jugador Más Valioso de la MLS.",
+      "imagen": "https://www.elimparcial.com/resizer/v2/MXOR6VTV6JDGTNKJ374ZN2MROQ.jpg?auth=b880128c80fd429e82b8c76fe7bc0a79dca3ba6c3e6e98571bb37e1f5cb70aba&smart=true&width=1200&height=630&quality=70",
+      "link": "https://www.lagaceta.com.ar/nota/1167606/deportes/messi-publico-historia-instagram-cuatro-anos-qatar-2022-compartio.html"
+    },
+    {
+      "id": "cmp-openai-gpt-live-12-video-en-vivo",
+      "origen": "Cerebros",
+      "fuente": "Arepa Tecnológica",
+      "fecha": 1797623580000,
+      "seccion": "ciencia",
+      "titulo": "ChatGPT ya puede ver, escuchar y hablar al mismo tiempo",
+      "texto": "OpenAI lanzó este viernes GPT-Live-1.2, una nueva versión de su modelo de voz que ahora también entiende video en vivo. El usuario puede encender la cámara del teléfono o compartir su pantalla y recibir respuestas al momento, por ejemplo para traducir un menú o armar un mueble paso a paso.\n\nLa actualización suma 15 voces en varios idiomas y acentos. Hay dos variantes, GPT-Live-1.2 y GPT-Live-1.2-Quip, y los desarrolladores ya pueden usar el modelo en la API. Con esto, ChatGPT compite de forma directa con Gemini Live, de Google.",
+      "imagen": "https://api.arepatecnologica.com/wp-content/uploads/2026/12/openai-gpt-live-1-2-video-chatgpt.jpg",
+      "link": "https://arepatecnologica.com/chatgpt-video-en-vivo-gpt-live-1-2-openai/"
+    },
+    {
+      "id": "cmp-tren-impacta-trailer-cemento-reynosa",
+      "origen": "City Reynosa",
+      "fuente": "El Mañana de Reynosa",
+      "fecha": 1797622620000,
+      "seccion": "reynosa",
+      "titulo": "Tren impacta tráiler cargado de cemento en Reynosa",
+      "texto": "Un tren golpeó este viernes el segundo remolque de un tráiler que transportaba cemento, en la zona de Los Cavazos, a la altura del kilómetro 8.5 de la carretera Ribereña, en Reynosa. Cientos de bultos quedaron regados sobre las vías y el pavimento. No hubo heridos: el chofer y el operador del tren salieron ilesos.\n\nSegún los primeros reportes, el conductor intentó ganarle el paso al ferrocarril cuando iba a entrar a un parque industrial. Agentes de Tránsito y personal ferroviario acudieron al lugar, y las autoridades determinarán las responsabilidades.",
+      "imagen": "https://blob.elmanana.com/images/2026/12/18/foto-1-50a3d3d9-focus-0-0-1200-647.webp",
+      "link": "https://www.elmanana.com/local/policia/colision-entre-trailer-y-tren-en-reynosa/6222195"
+    },
+    {
+      "id": "cmp-choque-autobus-matamoros-zacatecas-saltillo",
+      "origen": "City Reynosa",
+      "fuente": "POSTA México",
+      "fecha": 1797621540000,
+      "seccion": "mexico",
+      "titulo": "Choca autobús que salió de Matamoros y mueren cinco en Zacatecas",
+      "texto": "Cinco personas murieron y alrededor de 20 resultaron heridas, según cifras preliminares que varían entre autoridades y medios, cuando un autobús de la línea Futura chocó contra un tráiler en la carretera federal 54, tramo Zacatecas-Saltillo. El accidente ocurrió la mañana de este viernes en San Antonio de la Rosa, municipio de Villa de Cos.\n\nEl autobús había salido de Matamoros, Tamaulipas, rumbo a Irapuato, Guanajuato. De acuerdo con los primeros reportes, el tráiler estaba detenido a la orilla de la carretera y había neblina densa. Varios pasajeros quedaron atrapados y al menos tres heridos fueron trasladados en helicóptero. Las causas siguen bajo investigación.",
+      "imagen": "https://blob.posta.com.mx/images/2026/12/18/fatal-accidente-en-carretera-zacatecas-saltillo-deja-5-muertos-y-22-heridos-6e3cdcb2-focus-0-0-1200-675.webp",
+      "link": "https://www.posta.com.mx/coahuila/fatal-accidente-en-carretera-zacatecas-saltillo-deja-5-muertos-y-22-heridos/vl2292626"
+    },
+    {
+      "id": "cmp-sangre-san-genaro-no-se-licuo-napoles",
+      "origen": "City Reynosa",
+      "fuente": "Quotidiano Nazionale",
+      "fecha": 1797618960000,
+      "seccion": "mundo",
+      "titulo": "La sangre de San Genaro no se licuó en Nápoles",
+      "texto": "La reliquia con la sangre de San Genaro, patrono de Nápoles, permaneció sólida durante toda la ceremonia del miércoles 16 de diciembre en la catedral de esa ciudad italiana. El relicario volvió a guardarse a las 19:45 sin que ocurriera el fenómeno que los fieles esperan tres veces al año, y no se expondrá de nuevo hasta mayo.\n\nLa tradición popular lo toma como un mal presagio y lo asocia con episodios como el terremoto de 1980 o la pandemia en 2020. La fecha de diciembre recuerda la erupción del Vesubio de 1631, cuando, según la creencia, el santo protegió a la ciudad.",
+      "imagen": "https://www.quotidiano.net/image-service/view/acePublic/alias/contentid/NmEzYzkxZjQtMTYzOC00/0/napoli-una-delle-ultime-botteghe-della-storica-strada-della-musica-delle-ultime-botteghe-della-storica-strada-della-musica-napoli-una-delle-ultime-botteghe-della-storica-strada-della-musica-napoli-una-delle-ultime-botteghe-della-storica-strada-della-musica.webp?f=16%3A9&q=0.75&w=1200",
+      "link": "https://www.quotidiano.net/cronaca/sangue-san-gennaro-no-miracolo-ktln096w"
+    },
     {
       "id": "cmp-vuelca-autobus-autopista-reynosa-general-bravo",
       "origen": "City Reynosa",
