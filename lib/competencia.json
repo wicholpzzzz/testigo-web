@@ -1,171 +1,39 @@
 {
-  "actualizado": "2026-12-18T22:37:38.936Z",
+  "actualizado": "2026-12-22T14:10:25.574Z",
   "nota": "Lo llena cada 2-3 horas la tarea 'testigo-competencia-hoy': noticias que Cerebros y City Reynosa publicaron, con titular y texto propios de TESTIGO y foto de un medio. Se muestran 36 h en el apartado 'Cerebros / City Reynosa'.",
   "notas": [
     {
-      "id": "cmp-luigi-mangione-35-anos-prision",
+      "id": "cmp-meta-muse-network-agentes-ia",
       "origen": "Cerebros",
-      "fuente": "NBC News",
-      "fecha": 1797631320000,
-      "seccion": "eeuu",
-      "titulo": "Condenan a Luigi Mangione a más de 35 años de prisión federal",
-      "texto": "La jueza federal Margaret Garnett condenó este viernes en Manhattan a Luigi Mangione, de 28 años, a 425 meses de prisión, es decir, 35 años y cinco meses, por el asesinato de Brian Thompson, director ejecutivo de UnitedHealthcare. Al salir tendrá además cinco años de libertad supervisada.\n\nMangione se declaró culpable en agosto de dos cargos federales de acoso con resultado de muerte por el ataque a tiros del 4 de diciembre de 2024 en Nueva York. La fiscalía y la familia de la víctima pedían cadena perpetua; la defensa, no más de 25 años. Durante la audiencia volvió a disculparse con la familia Thompson. Todavía tiene pendiente el proceso estatal en Nueva York.",
-      "imagen": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261210-Luigi-Mangione-ew-321p-ff75fe.jpg",
-      "link": "https://www.nbcnews.com/news/us-news/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-rcna614576"
-    },
-    {
-      "id": "cmp-cinemex-rancheritos-con-queso",
-      "origen": "Cerebros",
-      "fuente": "POSTA México",
-      "fecha": 1797630960000,
-      "seccion": "mexico",
-      "titulo": "Cinemex venderá Rancheritos con queso en sus dulcerías",
-      "texto": "Cinemex anunció que sus dulcerías tendrán Rancheritos con queso, una opción para cambiar los nachos de siempre. Cada orden trae dos bolsas de 52 gramos y una porción de 105 gramos de queso; la imagen promocional los muestra con rodajas de jalapeño.\n\nLa cadena no publicó un precio y pide consultarlo en cada complejo. La botana llega junto con el estreno de Avengers: Doomsday, para el que también puso a la venta palomeras y vasos coleccionables.",
-      "imagen": "https://blob.posta.com.mx/images/2026/12/17/cinemex-cambia-los-nachos-por-rancheritos-con-queso-para-recibir-a-avengers-doomsday-12010915-focus-0-0-1200-675.webp",
-      "link": "https://www.posta.com.mx/share/cinemex-cambia-los-nachos-por-rancheritos-con-queso-para-recibir-a-avengers-doomsday/vl2292343"
-    },
-    {
-      "id": "cmp-uif-bloquea-1800-millones-nuevo-leon",
-      "origen": "Cerebros",
-      "fuente": "Excélsior",
-      "fecha": 1797625800000,
-      "seccion": "mexico",
-      "titulo": "La UIF bloquea más de 1,800 millones de pesos por caso Nuevo León",
-      "texto": "La Unidad de Inteligencia Financiera inmovilizó más de 1,800 millones de pesos de cuatro personas, dos físicas y dos morales, relacionadas con presuntas irregularidades en el manejo de recursos públicos en Nuevo León. Hacienda informó que están en la Lista de Personas Bloqueadas a solicitud de la Auditoría Superior de la Federación.\n\nLa dependencia aclaró que la medida es preventiva y no significa que haya una responsabilidad definitiva. Un día antes, el gobernador Samuel García aseguró que obtuvo una suspensión judicial contra el bloqueo de cuentas, y sostiene que los contratos señalados por la Auditoría ya habían sido investigados por la fiscalía estatal.",
-      "imagen": "https://imagenes.excelsior.com.mx/files/og_thumbnail/uploads/2026/12/09/6b1993c85fc2c.jpeg",
-      "link": "https://www.excelsior.com.mx/nacional/uif-inmoviliza-1800-mdp-nuevo-leon-lista-personas-bloqueadas-asf"
-    },
-    {
-      "id": "cmp-messi-historia-cuatro-anos-qatar",
-      "origen": "Cerebros",
-      "fuente": "La Gaceta",
-      "fecha": 1797625260000,
-      "seccion": "deportes",
-      "titulo": "Messi recuerda con tres estrellas los cuatro años del título en Qatar",
-      "texto": "Lionel Messi compartió este viernes en sus historias de Instagram la foto en la que levanta la Copa del Mundo en el estadio Lusail, a cuatro años de la final de Qatar 2022. No escribió ningún mensaje: solo agregó tres estrellas, una por cada título mundial de Argentina.\n\nLa imagen es la misma que publicó el 18 de diciembre de 2022, después de vencer a Francia en penales tras el 3-3. Es el primer aniversario desde que Argentina perdió la final del Mundial 2026 ante España, por 1-0 en tiempo extra. Esta semana, Messi también recibió su tercer premio consecutivo al Jugador Más Valioso de la MLS.",
-      "imagen": "https://www.elimparcial.com/resizer/v2/MXOR6VTV6JDGTNKJ374ZN2MROQ.jpg?auth=b880128c80fd429e82b8c76fe7bc0a79dca3ba6c3e6e98571bb37e1f5cb70aba&smart=true&width=1200&height=630&quality=70",
-      "link": "https://www.lagaceta.com.ar/nota/1167606/deportes/messi-publico-historia-instagram-cuatro-anos-qatar-2022-compartio.html"
-    },
-    {
-      "id": "cmp-openai-gpt-live-12-video-en-vivo",
-      "origen": "Cerebros",
-      "fuente": "Arepa Tecnológica",
-      "fecha": 1797623580000,
+      "fuente": "Engadget",
+      "fecha": 1797921780000,
       "seccion": "ciencia",
-      "titulo": "ChatGPT ya puede ver, escuchar y hablar al mismo tiempo",
-      "texto": "OpenAI lanzó este viernes GPT-Live-1.2, una nueva versión de su modelo de voz que ahora también entiende video en vivo. El usuario puede encender la cámara del teléfono o compartir su pantalla y recibir respuestas al momento, por ejemplo para traducir un menú o armar un mueble paso a paso.\n\nLa actualización suma 15 voces en varios idiomas y acentos. Hay dos variantes, GPT-Live-1.2 y GPT-Live-1.2-Quip, y los desarrolladores ya pueden usar el modelo en la API. Con esto, ChatGPT compite de forma directa con Gemini Live, de Google.",
-      "imagen": "https://api.arepatecnologica.com/wp-content/uploads/2026/12/openai-gpt-live-1-2-video-chatgpt.jpg",
-      "link": "https://arepatecnologica.com/chatgpt-video-en-vivo-gpt-live-1-2-openai/"
+      "titulo": "Meta lanza Muse Network: asistentes de IA que se ponen de acuerdo",
+      "texto": "Meta presentó Muse Network, una función que conecta a los agentes personales de inteligencia artificial Muse de distintos usuarios para que comparen agendas, se pasen información y organicen planes en común, como quién recoge a los niños o cuándo verse.\n\nLa conexión solo funciona si ambas personas usan Muse y aprueban el enlace; cada usuario decide con quién se conecta y qué puede compartir su asistente. Meta adelantó que la función llegará después a WhatsApp, sin fecha definida.",
+      "imagen": "https://www.engadget.com/img/gallery/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/l-intro-1797896913.jpg",
+      "link": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/"
     },
     {
-      "id": "cmp-tren-impacta-trailer-cemento-reynosa",
-      "origen": "City Reynosa",
-      "fuente": "El Mañana de Reynosa",
-      "fecha": 1797622620000,
-      "seccion": "reynosa",
-      "titulo": "Tren impacta tráiler cargado de cemento en Reynosa",
-      "texto": "Un tren golpeó este viernes el segundo remolque de un tráiler que transportaba cemento, en la zona de Los Cavazos, a la altura del kilómetro 8.5 de la carretera Ribereña, en Reynosa. Cientos de bultos quedaron regados sobre las vías y el pavimento. No hubo heridos: el chofer y el operador del tren salieron ilesos.\n\nSegún los primeros reportes, el conductor intentó ganarle el paso al ferrocarril cuando iba a entrar a un parque industrial. Agentes de Tránsito y personal ferroviario acudieron al lugar, y las autoridades determinarán las responsabilidades.",
-      "imagen": "https://blob.elmanana.com/images/2026/12/18/foto-1-50a3d3d9-focus-0-0-1200-647.webp",
-      "link": "https://www.elmanana.com/local/policia/colision-entre-trailer-y-tren-en-reynosa/6222195"
-    },
-    {
-      "id": "cmp-choque-autobus-matamoros-zacatecas-saltillo",
-      "origen": "City Reynosa",
-      "fuente": "POSTA México",
-      "fecha": 1797621540000,
+      "id": "cmp-fofo-marquez-amparo-reducen-condena",
+      "origen": "Cerebros",
+      "fuente": "Telediario",
+      "fecha": 1797918900000,
       "seccion": "mexico",
-      "titulo": "Choca autobús que salió de Matamoros y mueren cinco en Zacatecas",
-      "texto": "Cinco personas murieron y alrededor de 20 resultaron heridas, según cifras preliminares que varían entre autoridades y medios, cuando un autobús de la línea Futura chocó contra un tráiler en la carretera federal 54, tramo Zacatecas-Saltillo. El accidente ocurrió la mañana de este viernes en San Antonio de la Rosa, municipio de Villa de Cos.\n\nEl autobús había salido de Matamoros, Tamaulipas, rumbo a Irapuato, Guanajuato. De acuerdo con los primeros reportes, el tráiler estaba detenido a la orilla de la carretera y había neblina densa. Varios pasajeros quedaron atrapados y al menos tres heridos fueron trasladados en helicóptero. Las causas siguen bajo investigación.",
-      "imagen": "https://blob.posta.com.mx/images/2026/12/18/fatal-accidente-en-carretera-zacatecas-saltillo-deja-5-muertos-y-22-heridos-6e3cdcb2-focus-0-0-1200-675.webp",
-      "link": "https://www.posta.com.mx/coahuila/fatal-accidente-en-carretera-zacatecas-saltillo-deja-5-muertos-y-22-heridos/vl2292626"
+      "titulo": "Tribunal reduce la condena de 'Fofo' Márquez a 13 años y 4 meses",
+      "texto": "Un tribunal federal concedió un amparo a Rodolfo 'Fofo' Márquez y ordenó bajar su sentencia por tentativa de feminicidio de 17 años y seis meses a 13 años y cuatro meses. Los magistrados consideraron que la gravedad de la agresión se tomó en cuenta dos veces: para acreditar el delito y para aumentar la pena.\n\nEl Tribunal de Apelación de Tlalnepantla deberá recalcular la condena en la primera quincena de enero de 2027. Con el ajuste, su salida pasaría de octubre de 2041 a agosto de 2037; el amparo no lo deja libre y sigue preso en el penal de Molino de las Flores.",
+      "imagen": "https://cdn2.telediario.mx/uploads/media/2026/12/21/autoridades-informaron-cambio-condena-influencer-1.jpg",
+      "link": "https://www.telediario.mx/policia/caso-fofo-marquez-tribunal-federal-ordena-bajar-sentencia"
     },
     {
-      "id": "cmp-sangre-san-genaro-no-se-licuo-napoles",
-      "origen": "City Reynosa",
-      "fuente": "Quotidiano Nazionale",
-      "fecha": 1797618960000,
-      "seccion": "mundo",
-      "titulo": "La sangre de San Genaro no se licuó en Nápoles",
-      "texto": "La reliquia con la sangre de San Genaro, patrono de Nápoles, permaneció sólida durante toda la ceremonia del miércoles 16 de diciembre en la catedral de esa ciudad italiana. El relicario volvió a guardarse a las 19:45 sin que ocurriera el fenómeno que los fieles esperan tres veces al año, y no se expondrá de nuevo hasta mayo.\n\nLa tradición popular lo toma como un mal presagio y lo asocia con episodios como el terremoto de 1980 o la pandemia en 2020. La fecha de diciembre recuerda la erupción del Vesubio de 1631, cuando, según la creencia, el santo protegió a la ciudad.",
-      "imagen": "https://www.quotidiano.net/image-service/view/acePublic/alias/contentid/NmEzYzkxZjQtMTYzOC00/0/napoli-una-delle-ultime-botteghe-della-storica-strada-della-musica-delle-ultime-botteghe-della-storica-strada-della-musica-napoli-una-delle-ultime-botteghe-della-storica-strada-della-musica-napoli-una-delle-ultime-botteghe-della-storica-strada-della-musica.webp?f=16%3A9&q=0.75&w=1200",
-      "link": "https://www.quotidiano.net/cronaca/sangue-san-gennaro-no-miracolo-ktln096w"
-    },
-    {
-      "id": "cmp-vuelca-autobus-autopista-reynosa-general-bravo",
-      "origen": "City Reynosa",
-      "fuente": "El Horizonte",
-      "fecha": 1797615120000,
-      "seccion": "reynosa",
-      "titulo": "Vuelca autobús que venía de Estados Unidos en la autopista a Reynosa",
-      "texto": "Un autobús de pasajeros procedente de Estados Unidos se salió del camino y volcó la madrugada de este viernes en la autopista Reynosa-Monterrey, a la altura del kilómetro 181, en General Bravo, Nuevo León. Los primeros reportes hablan de 11 personas trasladadas en condición estable a hospitales de Reynosa; otros medios elevan la cifra a más de 30 lesionados.\n\nEl accidente se reportó alrededor de la 1:40 de la mañana, en el sentido de Reynosa hacia Monterrey. Acudieron Protección Civil de General Bravo y paramédicos de la Cruz Roja de Tamaulipas, y la circulación se cerró durante las maniobras. Todavía no se informa qué provocó la volcadura.",
-      "imagen": "https://d6isf1yxni2j5.cloudfront.net/vuelca_autobus_7e52688050.jpeg",
-      "link": "https://www.elhorizonte.mx/nuevoleon/vuelca-autobus-en-autopista-a-reynosa-en-general-bravo/1770779719"
-    },
-    {
-      "id": "cmp-iphone-18-modulo-camaras-maqueta",
+      "id": "cmp-starship-vuelo-16-captura-super-heavy",
       "origen": "Cerebros",
-      "fuente": "9to5Mac",
-      "fecha": 1797613620000,
+      "fuente": "La Hora (EFE)",
+      "fecha": 1797911700000,
       "seccion": "ciencia",
-      "titulo": "Filtran maquetas del iPhone 18 sin el módulo de cámaras en forma de píldora",
-      "texto": "Las maquetas del iPhone 18 difundidas esta semana por Vadim Yuryev muestran un cambio en la parte trasera: desaparece la base alargada que une las cámaras y los dos lentes quedan separados sobre un panel de vidrio plano. Los lentes, eso sí, siguen sobresaliendo del cuerpo del teléfono.\n\nTambién cambiarían el micrófono y el flash. Según la misma filtración, el iPhone 18e, más económico, tendría Dynamic Island y pantalla de 6.3 pulgadas. Se espera que Apple presente ambos modelos a principios de 2027; la empresa no ha confirmado nada, así que el diseño final podría ser distinto.",
-      "imagen": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/HZxySAqagAA_oBl.webp?resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/18/iphone-18-iphone-air-2-dummy-leaks/"
-    },
-    {
-      "id": "cmp-new-yorker-portada-robot-libro-metro",
-      "origen": "Cerebros",
-      "fuente": "Kottke",
-      "fecha": 1797610140000,
-      "seccion": "eeuu",
-      "titulo": "The New Yorker pone en portada a un robot leyendo entre celulares",
-      "texto": "La revista The New Yorker publicó una portada en la que un robot lee un libro en un vagón del metro mientras los pasajeros a su alrededor miran el celular. La ilustración aparece en la edición fechada el 14 de diciembre de 2026.\n\nEl autor es Edward Sorel, de 97 años, quien suma 49 portadas para la revista desde 1992. En una entrevista sobre este trabajo, el dibujante atribuyó a las computadoras la mayor parte de los cambios que ha visto en casi un siglo y opinó que acabaron con los impresos y con el cine.",
-      "imagen": "https://kottke.org/images/posts/01/editor-1796749772-426c6e7e.jpg",
-      "link": "https://kottke.org/26/12/are-the-bots-the-only-ones-reading-books-these-days"
-    },
-    {
-      "id": "cmp-guinness-pele-cristiano-ronaldo-mil-goles",
-      "origen": "Cerebros",
-      "fuente": "Bolavip",
-      "fecha": 1797608760000,
-      "seccion": "deportes",
-      "titulo": "Guinness reconoce a Pelé con 1,279 goles y reabre el debate por CR7",
-      "texto": "Una publicación antigua de Guinness World Records volvió a circular en redes justo cuando Cristiano Ronaldo se acerca a los mil goles. El organismo le reconoce a Pelé 1,279 anotaciones, por lo que el portugués no sería el primero en llegar a esa cifra.\n\nLa diferencia está en cómo se cuenta: la IFFHS solo toma en cuenta partidos oficiales y ahí Cristiano es líder histórico con 991 goles, mientras que aficionados señalan que el total del brasileño incluye amistosos. El delantero del Al Nassr llegó a ese número con un doblete en el triunfo 4-2 sobre el Al Fayha.",
-      "imagen": "https://queretaro.quadratin.com.mx/www/wp-content/uploads/2026/12/939651198_1010872088312667_3352649324628931903_n.jpg",
-      "link": "https://bolavip.com/en/soccer/guinness-world-records-could-alter-cristiano-ronaldos-pursuit-of-soccers-all-time-scoring-title"
-    },
-    {
-      "id": "cmp-chatgpt-apple-watch-dots",
-      "origen": "Cerebros",
-      "fuente": "Applesfera",
-      "fecha": 1797604860000,
-      "seccion": "ciencia",
-      "titulo": "ChatGPT llega al Apple Watch con sus agentes Dots",
-      "texto": "OpenAI lanzó una versión de ChatGPT para el Apple Watch, enfocada en los Dots, sus agentes de inteligencia artificial. Desde el reloj se pueden leer los mensajes que envían, dictarles respuestas y hablar con ellos por voz, mientras siguen trabajando en segundo plano en las tareas encargadas.\n\nLa aplicación se instala sola si ya está en el iPhone y requiere watchOS 26 o una versión posterior. Para usar los Dots hace falta una suscripción Plus, Pro o Business de ChatGPT.",
-      "imagen": "https://i.blogs.es/d787f5/dots-chatgpt-apple-watch/1366_2000.jpeg",
-      "link": "https://www.applesfera.com/aplicaciones-watchos/chatgpt-acaba-colar-su-mejor-ia-apple-watch-mejor-que-puede-eclipsar-a-siri"
-    },
-    {
-      "id": "cmp-tigres-del-norte-mananera-sheinbaum-dia-migrante",
-      "origen": "Cerebros",
-      "fuente": "López-Dóriga Digital",
-      "fecha": 1797604080000,
-      "seccion": "mexico",
-      "titulo": "Los Tigres del Norte cantan en la mañanera por el Día del Migrante",
-      "texto": "Los Tigres del Norte fueron los invitados de la presidenta Claudia Sheinbaum este viernes en Palacio Nacional, en una conferencia dedicada al Día Internacional del Migrante. El grupo cerró con fragmentos de \"Somos más americanos\", \"México sigue de pie\" y \"La jaula de oro\", y no hubo sesión de preguntas.\n\nLos músicos contaron cómo fue llegar a Estados Unidos y hablaron de la discriminación que enfrentan los migrantes. Sheinbaum recordó que cerca de 40 millones de mexicanos viven en ese país y anunció que en 2027 habrá varios días de homenaje a la agrupación.",
-      "imagen": "https://lopezdoriga.com/wp-content/uploads/2026/12/los-tigres-del-norte-en-la-mananera-del-pueblo.jpg",
-      "link": "https://lopezdoriga.com/entretenimiento/los-tigres-del-norte-se-presentan-mananera-sheinbaum-somos-discriminados-acusan/"
-    },
-    {
-      "id": "cmp-zelda-pelicula-nintendo-direct-22-diciembre",
-      "origen": "Cerebros",
-      "fuente": "MeriStation",
-      "fecha": 1797603180000,
-      "seccion": "pop",
-      "titulo": "Nintendo mostrará la película de Zelda este martes 22 de diciembre",
-      "texto": "Nintendo anunció una transmisión especial dedicada a la película de acción real de The Legend of Zelda. Será el martes 22 de diciembre a las 8:00 de la mañana, hora del centro de México, con Shigeru Miyamoto como presentador. La compañía prometió imágenes del filme, y medios especializados esperan ver ahí el primer tráiler.\n\nBo Bragason interpreta a Zelda y Benjamin Evan Ainsworth a Link, bajo la dirección de Wes Ball. La cinta, producida por Nintendo con Sony Pictures, tiene su estreno previsto para el 30 de abril de 2027.",
-      "imagen": "https://img.asmedia.epimg.net/resizer/v2/UCYNSSRZYBA43NUZXVGZRUGHYQ.jpg?auth=c8c6eaaa491f9260db526ec227d1957fa70984e20bdc7036feec9b5a251fedb7&width=1472&height=828&smart=true",
-      "link": "https://as.com/meristation/noticias/anunciado-nintendo-direct-de-the-legend-of-zelda-la-pelicula-de-la-saga-fecha-hora-y-como-ver-f202612-n/"
+      "titulo": "Starship despega en su vuelo 16 y la torre atrapa al Super Heavy",
+      "texto": "SpaceX lanzó el domingo desde Starbase, Texas, el vuelo 16 de Starship, un día después de lo previsto por una fuga en los sistemas de tierra. El propulsor Super Heavy regresó a la plataforma y fue atrapado por los brazos de la torre, la primera recuperación de un propulsor de tercera generación.\n\nLa nave colocó en órbita 24 satélites Starlink V3 y quedó en vuelo con un plan de unas 22 horas en el espacio. SpaceX intentará también recuperar la nave con la torre al cierre de la misión.",
+      "imagen": "https://lahora.gt/wp-content/uploads/sites/5/2026/12/6417811cf828d22067be8d725c92deb26bb70fcc.jpg",
+      "link": "https://lahora.gt/internacionales/agenciaefe/2026/12/21/el-starship-de-spacex-supera-con-exito-la-primera-fase-de-su-decimosexto-vuelo-de-prueba/"
     }
   ]
 }
