@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-22T14:10:25.574Z",
+  "actualizado": "2026-12-22T14:57:23.796Z",
   "nota": "Lo llena cada 2-3 horas la tarea 'testigo-competencia-hoy': noticias que Cerebros y City Reynosa publicaron, con titular y texto propios de TESTIGO y foto de un medio. Se muestran 36 h en el apartado 'Cerebros / City Reynosa'.",
   "notas": [
+    {
+      "id": "cmp-chris-hemsworth-agradece-thor-doomsday",
+      "origen": "Cerebros",
+      "fuente": "GamesRadar",
+      "fecha": 1797949200000,
+      "seccion": "hollywood",
+      "titulo": "Chris Hemsworth agradece a los fans tras 15 años como Thor",
+      "texto": "Chris Hemsworth publicó un video en el que agradece a los seguidores de Marvel por acompañarlo en su etapa como Thor, personaje al que ha dado vida diez veces desde 2011. El actor calificó la experiencia como \"un honor y un privilegio\" y lo más importante de su carrera, y celebró el estreno récord de Avengers: Doomsday.\n\nEl mensaje llega pocos días después de la premiere mundial de la película en el Intuit Dome de Inglewood, California, a la que asistió el 14 de diciembre. Aunque muchos fans lo interpretaron como una despedida, Hemsworth no ha confirmado que deje el papel.",
+      "imagen": "https://images.hellomagazine.com/horizon/landscape/1200/df6840c644ed-gettyimages-2309961272.jpg",
+      "link": "https://www.gamesradar.com/entertainment/marvel-movies/chris-hemsworth-says-its-been-an-absolute-honor-and-privilege-to-play-thor-in-emotional-post-avengers-doomsday-statement/"
+    },
+    {
+      "id": "cmp-zelda-live-action-primer-trailer",
+      "origen": "Cerebros",
+      "fuente": "Yahoo",
+      "fecha": 1797948300000,
+      "seccion": "pop",
+      "titulo": "Nintendo estrena el primer tráiler de la película de Zelda",
+      "texto": "Nintendo presentó este martes, durante un Nintendo Direct, el primer adelanto de la película en acción real de The Legend of Zelda, con las primeras imágenes de Link, la princesa Zelda y Ganondorf. Benjamin Evan Ainsworth interpreta a Link, Bo Bragason a Zelda y Uli Latukefu a Ganondorf, bajo la dirección de Wes Ball.\n\nEl tráiler también muestra al fallecido Sam Neill como el rey Rhoam de Hyrule, padre de Zelda, en lo que será su último papel en cine; el actor murió en julio a los 78 años tras terminar el rodaje. La cinta, producida junto con Sony, llegará a los cines el 30 de abril de 2027.",
+      "imagen": "https://s.yimg.com/lo/mysterio/api/813eea79fe845b72118ac151deb19e64eed262488fcc6e3b9c5ccd34cea928f8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-zelda-movie-trailer_7184.jpg",
+      "link": "https://www.yahoo.com/entertainment/movies/article/nintendos-epic-1st-legend-of-zelda-trailer-showcases-sam-neills-final-movie-role-143537620.html"
+    },
     {
       "id": "cmp-meta-muse-network-agentes-ia",
       "origen": "Cerebros",
