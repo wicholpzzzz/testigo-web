@@ -1,18 +1,18 @@
 {
-  "semana": "2026-12-14",
-  "nota": "Lo llena cada lunes la tarea 'testigo-estudio-semanal'. Corrida del lunes 14-dic: Google Trends MX (7-14 dic) y lo que viene (Cruz Azul bicampeon, final Intercontinental 16 dic, aguinaldo antes del 20, Avengers 17 dic, frente frio 13). Facebook sin sesion: no hubo datos de competencia. Un tema con \"seccion\" solo cuenta en ese turno.",
+  "semana": "2026-12-22",
+  "nota": "Lo llena cada lunes la tarea 'testigo-estudio-semanal'. Corrida del 22-dic (la del lunes 21 salio tarde): Google Trends MX (15-22 dic: rio atmosferico 1M+, clima, final femenil, Copa del Rey, tu dinero), Facebook Cerebros y City Reynosa con sesion, y lo que viene (final femenil 22 dic, frio 22-25, Navidad, NFL de Navidad, Clausura 2027 el 8 ene). Un tema con \"seccion\" solo cuenta en ese turno.",
   "temas": [
-    {"tema": "Cruz Azul bicampeon", "palabras": ["cruz azul", "bicampeon", "bicampeonato", "joel huiqui", "andres gudiño", "piojo alvarado", "hugo camberos", "willer ditta", "chivas"], "peso": 2, "seccion": "deportes"},
-    {"tema": "Aguinaldo y tu dinero", "palabras": ["aguinaldo", "profedet", "profeco", "fraude", "beca benito juarez", "pension bienestar", "calendario de pagos"], "peso": 2},
-    {"tema": "Futbol europeo", "palabras": ["real madrid", "barcelona", "arsenal", "manchester city", "chelsea", "osasuna", "atletico de madrid", "champions league"], "peso": 1.5, "seccion": "deportes"},
-    {"tema": "Final Intercontinental", "palabras": ["copa intercontinental", "psg", "mamelodi sundowns", "palmeiras", "doha"], "peso": 1, "seccion": "deportes"},
-    {"tema": "Liga MX Femenil", "palabras": ["liga mx femenil", "pumas femenil", "america femenil", "chivas femenil", "rayadas", "final femenil"], "peso": 1.5, "seccion": "deportes"},
-    {"tema": "Frio y servicio", "palabras": ["frente frio", "heladas", "hoy no circula", "contingencia ambiental", "sismo", "temblor", "epicentro", "falla de whatsapp", "whatsapp"], "peso": 1.5},
-    {"tema": "Reynosa servicio y sucesos", "palabras": ["comapa", "reynosa", "puente internacional", "volcadura", "rio bravo", "matamoros"], "peso": 1.5},
-    {"tema": "Avengers y estrenos", "palabras": ["avengers", "doomsday", "marvel", "globos de oro", "la odisea"], "peso": 1, "seccion": "pop"},
-    {"tema": "Realities y famosos", "palabras": ["mansion vip", "kim shantal", "quien es la mascara", "carlos rivera", "laura bozzo", "luis miguel"], "peso": 1, "seccion": "pop"},
-    {"tema": "Posadas y Navidad", "palabras": ["posadas", "posada", "navidad", "nochebuena", "solsticio", "geminidas"], "peso": 1},
-    {"tema": "Toluca y tecnicos", "palabras": ["toluca", "antonio mohamed", "diego alonso", "matias almeyda"], "peso": 0.5, "seccion": "deportes"},
-    {"tema": "NFL y UFC", "palabras": ["packers", "bills", "chiefs", "cowboys", "diego lopes", "charles oliveira", "ufc"], "peso": 0.5, "seccion": "deportes"}
+    {"tema": "Frio, nieve y rio atmosferico", "palabras": ["rio atmosferico", "frente frio", "nieve", "nevada", "heladas", "masa de aire frio", "aguanieve", "temperaturas bajo cero", "evento invernal"], "peso": 2},
+    {"tema": "Final Liga MX Femenil", "palabras": ["america femenil", "rayadas", "monterrey femenil", "final femenil", "liga mx femenil", "bicampeonato femenil"], "peso": 2, "seccion": "deportes"},
+    {"tema": "Tu dinero en fiestas", "palabras": ["aguinaldo", "profedet", "transferencia bancaria", "banxico", "dinero en efectivo", "beca rita cetina", "pension bienestar", "escasez de gasolina", "desabasto de gasolina", "precio de la gasolina"], "peso": 1.5},
+    {"tema": "Reynosa sucesos y servicio", "palabras": ["reynosa", "desaparecida", "ficha de busqueda", "puentes internacionales", "puente internacional", "comapa", "matamoros", "rio bravo", "sedena"], "peso": 1.5},
+    {"tema": "Navidad y fin de año", "palabras": ["navidad", "nochebuena", "año nuevo", "posada", "cena de navidad", "santos inocentes", "pirotecnia", "solsticio de invierno"], "peso": 1.5},
+    {"tema": "Futbol europeo y copas", "palabras": ["real madrid", "barcelona", "copa del rey", "arsenal", "manchester united", "chelsea", "athletic", "real sociedad", "manchester city"], "peso": 1.5, "seccion": "deportes"},
+    {"tema": "NFL y NBA de Navidad", "palabras": ["chiefs", "patriots", "packers", "bears", "bills", "broncos", "rams", "seahawks", "eagles", "lakers"], "peso": 1, "seccion": "deportes"},
+    {"tema": "Tevez, Messi y Cristiano", "palabras": ["carlos tevez", "messi", "inter miami", "al-nassr", "cristiano ronaldo", "concachampions"], "peso": 1, "seccion": "deportes"},
+    {"tema": "Marvel y estrenos", "palabras": ["avengers", "doomsday", "secret wars", "thor", "loki", "robert downey", "doctor doom", "zelda"], "peso": 1, "seccion": "pop"},
+    {"tema": "Famosos y realities", "palabras": ["la granja vip", "luisito comunica", "niurka", "ari telch", "manelick de la parra", "sasha sokol", "chabelo"], "peso": 1, "seccion": "pop"},
+    {"tema": "Liga MX mercado y Clausura 2027", "palabras": ["clausura 2027", "santiago baños", "club america", "cruz azul", "fichaje", "refuerzo"], "peso": 0.5, "seccion": "deportes"},
+    {"tema": "IA y tecnologia", "palabras": ["openai", "chatgpt", "muse network", "spacex", "starship", "xbox"], "peso": 0.5}
   ]
 }
