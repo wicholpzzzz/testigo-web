@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-28T20:11:48.523Z",
+  "actualizado": "2026-12-28T22:56:59.271Z",
   "nota": "Lo llena cada 2-3 horas la tarea 'testigo-competencia-hoy': noticias que Cerebros y City Reynosa publicaron, con titular y texto propios de TESTIGO y foto de un medio. Se muestran 36 h en el apartado 'Cerebros / City Reynosa'.",
   "notas": [
+    {
+      "id": "cmp-muere-ana-gabriela-amato-esposa-julian-quinones",
+      "origen": "Cerebros",
+      "fuente": "Bolavip México",
+      "fecha": 1798493700000,
+      "seccion": "deportes",
+      "titulo": "Muere Ana Gabriela Amato, esposa de Julián Quiñones",
+      "texto": "Ana Gabriela Quiñones Amato, esposa del delantero de la Selección Mexicana Julián Quiñones, falleció. La noticia se dio a conocer este lunes 28 de diciembre en un comunicado del Al-Qadsiah, el club de Arabia Saudita donde juega el futbolista, que envió sus condolencias a la familia y pidió respetar su privacidad durante el duelo. La causa de la muerte no se ha informado.\n\nLa Federación Mexicana de Futbol también expresó su pésame. Ana Gabriela, originaria de Monterrey, era licenciada en Comunicación, modelo y creadora de contenido. La pareja se conoció en 2020, cuando él jugaba en Tigres, y tenía una hija, Alanna. Hace unos días habían compartido fotos de su Navidad en familia en Monterrey.",
+      "imagen": "https://media.bolavip.com/wp-content/uploads/sites/23/2026/12/28162042/Screenshot_2026-12-28-16-20-20-14_1c337646f29875672b5a61192b9010f9-e1798496464391-1200x740.webp",
+      "link": "https://bolavip.com/mx/seleccionmexicana/el-ultimo-mensaje-que-compartio-ana-gabriela-con-julian-quinones-tras-su-fallecimiento"
+    },
+    {
+      "id": "cmp-harry-potter-serie-hbo-record-estreno",
+      "origen": "Cerebros",
+      "fuente": "TheWrap",
+      "fecha": 1798490940000,
+      "seccion": "pop",
+      "titulo": "La serie de Harry Potter logra el mejor estreno en la historia de HBO",
+      "texto": "El primer episodio de la nueva serie de Harry Potter reunió 46.8 millones de espectadores en el mundo durante sus primeros tres días, de acuerdo con cifras de la propia empresa que combinan mediciones de Nielsen y datos internos. Es el estreno de serie más visto de HBO: superó por 18 millones a La casa del dragón, que tenía la marca con 28.8 millones desde 2022.\n\nLos dos primeros capítulos se estrenaron el 25 de diciembre y el segundo sumó 43.1 millones de espectadores en el mismo lapso. La compañía también reportó un récord de suscripciones a HBO Max en 24 horas. La temporada, protagonizada por Dominic McLaughlin, tiene ocho episodios y continúa el 3 de enero.",
+      "imagen": "https://www.thewrap.com/wp-content/uploads/2026/12/harry-potter-dominic-mclaughlin-aidan-monaghan-hbo.jpg",
+      "link": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-episodes-1-2-ratings/"
+    },
     {
       "id": "cmp-sheinbaum-explica-alza-precio-jitomate-aranceles",
       "origen": "Cerebros",
