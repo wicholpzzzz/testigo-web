@@ -1,7 +1,62 @@
 {
-  "actualizado": "2026-12-28T14:57:16.907Z",
+  "actualizado": "2026-12-28T18:19:53.440Z",
   "nota": "Lo llena cada 2-3 horas la tarea 'testigo-competencia-hoy': noticias que Cerebros y City Reynosa publicaron, con titular y texto propios de TESTIGO y foto de un medio. Se muestran 36 h en el apartado 'Cerebros / City Reynosa'.",
   "notas": [
+    {
+      "id": "cmp-mbappe-mejor-jugador-globe-soccer-2026",
+      "origen": "Cerebros",
+      "fuente": "OKDiario",
+      "fecha": 1798474620000,
+      "seccion": "deportes",
+      "titulo": "Mbappé, mejor jugador del año en los Globe Soccer Awards",
+      "texto": "Kylian Mbappé ganó este lunes el premio al mejor jugador de 2026 en la edición 17 de los Globe Soccer Awards, celebrada en Dubái. Cristiano Ronaldo fue el encargado de entregarle el trofeo en el escenario. El delantero del Real Madrid también se llevó los reconocimientos al mejor delantero y al máximo goleador de LaLiga 2025-2026.\n\nEs la segunda vez que el francés obtiene este galardón; la primera fue en 2021, cuando jugaba en el PSG. Según EFE, cerró la temporada 2025-2026 con 58 goles y 13 asistencias en 60 partidos. En la rama femenil, el premio a la mejor jugadora fue para Alexia Putellas.",
+      "imagen": "https://okdiario.com/img/2026/12/28/cristiano-y-mbappe.-tv.jpg",
+      "link": "https://okdiario.com/diariomadridista/real-madrid/globe-soccer-awards-coronan-mbappe-como-mejor-jugador-del-mundo-inventan-uno-contentar-lamine-21481118"
+    },
+    {
+      "id": "cmp-lamine-yamal-mejor-jugador-laliga-globe-soccer",
+      "origen": "Cerebros",
+      "fuente": "ESPN",
+      "fecha": 1798473420000,
+      "seccion": "deportes",
+      "titulo": "Lamine Yamal, mejor jugador de LaLiga 2025-26 en Dubái",
+      "texto": "Lamine Yamal fue reconocido como el mejor jugador de LaLiga en la temporada 2025-2026 durante los Globe Soccer Awards, realizados este lunes en Dubái. El futbolista del Barcelona acudió a recoger el trofeo y dijo que jugar en su club es un orgullo que no vive como presión.\n\nEl Barcelona dominó los premios de la liga española: también fue elegido mejor equipo de la campaña, Hansi Flick ganó como mejor entrenador y Joan García recibió el premio a la mejor atajada. El presidente del club, Joan Laporta, subió por los galardones de ambos.",
+      "imagen": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1764977_1296x729_16%2D9.jpg",
+      "link": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17682940/barcelona-premios-la-liga-globe-soccer-lamine-yamal"
+    },
+    {
+      "id": "cmp-trump-responde-sheinbaum-cuba-carteles",
+      "origen": "Cerebros",
+      "fuente": "Infobae",
+      "fecha": 1798472580000,
+      "seccion": "mexico",
+      "titulo": "Trump pide a Sheinbaum ocuparse de los cárteles y no de Cuba",
+      "texto": "Donald Trump respondió este lunes a Claudia Sheinbaum, quien condenó el ataque de Estados Unidos a Cuba. En una conferencia en Mar-a-Lago, Florida, dijo que la presidenta de México es su amiga y una persona agradable, pero que debería ocuparse de sus propios asuntos porque, según él, los cárteles controlan el país.\n\nTrump aseguró que su gobierno ya frenó el 97 % de la droga que llegaba por mar y adelantó que ahora empezará a actuar contra el tráfico por tierra. Horas antes, Sheinbaum había exigido respeto a la soberanía de la isla y pedido a la ONU actuar en favor de la paz.",
+      "imagen": "https://www.infobae.com/resizer/v2/TCLWVZ5ZXNHV3EZANTXCQMADLM.JPG?auth=c8f339ef2b19a5b21c557dfde3569f2eb1fcffe4f6ecd0a651c861173d22000e&smart=true&width=1200&height=630&quality=85",
+      "link": "https://www.infobae.com/mexico/2026/12/28/trump-responde-a-sheinbaum-tras-postura-de-mexico-por-operacion-militar-de-eeuu-en-cuba-deberia-ocuparse-de-sus-propios-asuntos/"
+    },
+    {
+      "id": "cmp-sheinbaum-descarta-intervencion-eeuu-mexico",
+      "origen": "Cerebros",
+      "fuente": "El Universal",
+      "fecha": 1798470780000,
+      "seccion": "mexico",
+      "titulo": "Sheinbaum descarta una intervención militar de EE.UU. en México",
+      "texto": "La presidenta Claudia Sheinbaum afirmó este lunes que su gobierno no tiene información, alertas ni indicios de una posible intervención militar de Estados Unidos en México. Lo dijo en su conferencia matutina en Palacio Nacional, al ser cuestionada tras el ataque estadounidense a Cuba.\n\nSheinbaum señaló que hay comunicación permanente con Washington, sobre todo en seguridad: el Comando Norte mantiene contacto con la Defensa y la Marina, y la Cancillería con el Departamento de Estado. Insistió en que la relación se basa en la colaboración sin subordinación.",
+      "imagen": "https://www.eluniversal.com.mx/resizer/v2/P7E4YRYU2VFXBELOBXOZZ7E3BA.jpeg?auth=6c898edd7e94a5a5dbe552494f5d7ff59351bd2e4c8248b6c84e2aad719bc419",
+      "link": "https://www.eluniversal.com.mx/nacion/sheinbaum-descarta-riesgo-de-intervencion-militar-de-estados-unidos-en-mexico-no-tenemos-ninguna-informacion/"
+    },
+    {
+      "id": "cmp-microsoft-fondo-windows-xp-bliss-windows-11",
+      "origen": "Cerebros",
+      "fuente": "IT-Connect",
+      "fecha": 1798469520000,
+      "seccion": "ciencia",
+      "titulo": "Microsoft lleva a Windows 11 un fondo inspirado en Windows XP",
+      "texto": "Microsoft publicó dos fondos de pantalla gratuitos para Windows 11 que recuerdan a Bliss, la famosa colina verde de Windows XP. Hay una versión de día y otra de noche, en las que el pasto se cambia por curvas con efecto 3D. Se descargan desde Microsoft Store con el nombre Windows Insider Horizon.\n\nLa empresa los presentó como un agradecimiento de fin de año a los usuarios del programa Insider y no mencionó a Windows XP en el anuncio. La imagen original es una fotografía real que Charles O'Rear tomó en California en 1996; el fotógrafo murió el 17 de noviembre, a los 84 años.",
+      "imagen": "https://www.it-connect.fr/wp-content-itc/uploads/2026/12/fond-ecran-windows-insider-horizon-jour-1536x864.jpg",
+      "link": "https://www.it-connect.tech/windows-xps-bliss-gets-a-windows-11-remix-with-a-night-version/"
+    },
     {
       "id": "cmp-cuba-rompe-relaciones-diplomaticas-eeuu",
       "origen": "Cerebros",
