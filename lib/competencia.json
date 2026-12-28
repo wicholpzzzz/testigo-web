@@ -1,7 +1,62 @@
 {
-  "actualizado": "2026-12-28T18:19:53.440Z",
+  "actualizado": "2026-12-28T20:11:48.523Z",
   "nota": "Lo llena cada 2-3 horas la tarea 'testigo-competencia-hoy': noticias que Cerebros y City Reynosa publicaron, con titular y texto propios de TESTIGO y foto de un medio. Se muestran 36 h en el apartado 'Cerebros / City Reynosa'.",
   "notas": [
+    {
+      "id": "cmp-sheinbaum-explica-alza-precio-jitomate-aranceles",
+      "origen": "Cerebros",
+      "fuente": "Infobae",
+      "fecha": 1798486800000,
+      "seccion": "mexico",
+      "titulo": "Sheinbaum liga el alza del jitomate a los aranceles de EE.UU.",
+      "texto": "La presidenta Claudia Sheinbaum explicó en su conferencia de este lunes 28 de diciembre que el jitomate se encareció porque, tras los aranceles de Estados Unidos, algunos productores de Sinaloa cambiaron de cultivo y hubo menos producto para el mercado nacional. Según el INEGI, su precio subió 58.2% en la primera quincena de diciembre.\n\nLa Profeco reportó que el kilo de jitomate saladette ya bajó a un promedio de 37.65 pesos en centrales de abasto y mercados, aunque en los supermercados la baja va más lenta. La inflación anual llegó a 4.68% en esa quincena, y la mandataria espera que disminuya en enero.",
+      "imagen": "https://www.infobae.com/resizer/v2/RFYTI4CIY5BY7DHMPC7O42A3M4.png?auth=b51ad46b8dfc826d7f447b6eb893030632f9b692f2443afd6a088bb537b6032f&smart=true&width=1200&height=630&quality=85",
+      "link": "https://www.infobae.com/mexico/2026/12/28/jitomate-el-gran-culpable-de-la-inflacion-en-mexico-sheinbaum-explica-como-se-disparo-el-precio-y-su-relacion-con-los-aranceles-de-eeuu/"
+    },
+    {
+      "id": "cmp-sheinbaum-llamada-guterres-diaz-canel-cuba",
+      "origen": "Cerebros",
+      "fuente": "Infobae",
+      "fecha": 1798486560000,
+      "seccion": "mexico",
+      "titulo": "Sheinbaum habla con Díaz-Canel y Guterres tras el ataque a Cuba",
+      "texto": "La presidenta Claudia Sheinbaum informó este lunes que habló por teléfono con el secretario general de la ONU, António Guterres, y con el presidente de Cuba, Miguel Díaz-Canel, después del ataque militar de Estados Unidos contra la isla.\n\nEn un mensaje en X, dijo que reiteró la postura de México y respaldó que se convoque al Consejo de Seguridad de la ONU para dar prioridad a la paz y al diálogo. Horas antes, en su conferencia en Palacio Nacional, ya había rechazado la ofensiva ordenada por Donald Trump.",
+      "imagen": "https://www.infobae.com/resizer/v2/LN5XQ4KVVJC5NE6GBMDQU2SFOA.jpg?auth=5d23928437677ae0d7e040a3081ea4c39c5754de8aa3a8649ed771fc867ddf12&smart=true&width=1200&height=630&quality=85",
+      "link": "https://www.infobae.com/mexico/2026/12/28/sheinbaum-hablo-por-telefono-con-diaz-canel-y-el-secretario-general-de-la-onu-tras-respuesta-de-trump-sobre-cuba/"
+    },
+    {
+      "id": "cmp-onu-guterres-condena-ataque-eeuu-cuba",
+      "origen": "Cerebros",
+      "fuente": "La Opinión",
+      "fecha": 1798484580000,
+      "seccion": "mundo",
+      "titulo": "La ONU condena el ataque de Estados Unidos a Cuba",
+      "texto": "El secretario general de la ONU, António Guterres, condenó este lunes la ofensiva militar de Estados Unidos contra Cuba. Afirmó que viola el derecho internacional y pidió a los dos países evitar que el conflicto crezca.\n\nGuterres habló ante la prensa a las puertas del Consejo de Seguridad y llamó a resolver la crisis con diálogo y diplomacia. Donald Trump describió la operación como un ataque de precisión contra un programa cubano de drones y misiles. El portugués deja el cargo esta semana.",
+      "imagen": "https://laopinion.com/wp-content/uploads/sites/3/2026/12/AP26362553539534.jpg?w=1200",
+      "link": "https://laopinion.com/2026/12/28/onu-condena-el-ataque-de-ee-uu-a-cuba-y-urge-a-evitar-una-mayor-escalada/"
+    },
+    {
+      "id": "cmp-cristiano-ronaldo-the-greatest-globe-soccer-2026",
+      "origen": "Cerebros",
+      "fuente": "Infobae",
+      "fecha": 1798483980000,
+      "seccion": "deportes",
+      "titulo": "Cristiano Ronaldo gana el premio The Greatest en Dubái",
+      "texto": "Cristiano Ronaldo recibió este lunes el premio The Greatest, un reconocimiento especial a su carrera, en los Globe Soccer Awards 2026, celebrados en el hotel Atlantis The Palm de Dubái.\n\nEl trofeo es un balón con 992 diamantes, uno por cada gol oficial del portugués, y tiene ocho espacios vacíos para los que le faltan para llegar a 1,000. En la misma gala, Kylian Mbappé fue elegido mejor jugador del año.",
+      "imagen": "https://www.infobae.com/resizer/v2/6Q54UIWTSREKDKNIGXSLXK3NPM.jpg?auth=212add709fc6d1bdfecace5d7ab2ea62e270f00f0781f15511a6fd54fe6d02f3&smart=true&width=1200&height=630&quality=85",
+      "link": "https://www.infobae.com/deportes/2026/12/28/el-polemico-premio-que-gano-cristiano-ronaldo-y-su-llamativa-reflexion-sobre-su-retiro-y-el-de-lionel-messi/"
+    },
+    {
+      "id": "cmp-cristiano-ronaldo-mil-goles-2027-retiro",
+      "origen": "Cerebros",
+      "fuente": "Meridiano",
+      "fecha": 1798483440000,
+      "seccion": "deportes",
+      "titulo": "Cristiano Ronaldo confía en llegar a los 1,000 goles en 2027",
+      "texto": "Cristiano Ronaldo aseguró este lunes en Dubái que alcanzará los 1,000 goles oficiales en 2027. El delantero del Al-Nassr suma 992 y dijo que esa marca sería uno de los logros más importantes de su carrera, incluso por encima de su primera Champions.\n\nDurante la gala de los Globe Soccer Awards contó, según recogió Infobae, que su mujer le propuso retirarse después de esos ocho goles para pasar más tiempo con ella. Él respondió que ya se verá, porque todavía se siente bien físicamente.",
+      "imagen": "https://pxcdn.meridiano.net/122026/1798480086276.jpg?&cw=1200&ch=630",
+      "link": "https://meridiano.net/futbol/futbol-internacional/cristiano-ronaldo-gana-el-premio-al-mejor-jugador-de-la-historia-20261228134400"
+    },
     {
       "id": "cmp-mbappe-mejor-jugador-globe-soccer-2026",
       "origen": "Cerebros",
