@@ -1,61 +1,39 @@
 {
-  "actualizado": "2026-12-22T14:57:23.796Z",
+  "actualizado": "2026-12-28T14:57:16.907Z",
   "nota": "Lo llena cada 2-3 horas la tarea 'testigo-competencia-hoy': noticias que Cerebros y City Reynosa publicaron, con titular y texto propios de TESTIGO y foto de un medio. Se muestran 36 h en el apartado 'Cerebros / City Reynosa'.",
   "notas": [
     {
-      "id": "cmp-chris-hemsworth-agradece-thor-doomsday",
+      "id": "cmp-cuba-rompe-relaciones-diplomaticas-eeuu",
       "origen": "Cerebros",
-      "fuente": "GamesRadar",
-      "fecha": 1797949200000,
-      "seccion": "hollywood",
-      "titulo": "Chris Hemsworth agradece a los fans tras 15 años como Thor",
-      "texto": "Chris Hemsworth publicó un video en el que agradece a los seguidores de Marvel por acompañarlo en su etapa como Thor, personaje al que ha dado vida diez veces desde 2011. El actor calificó la experiencia como \"un honor y un privilegio\" y lo más importante de su carrera, y celebró el estreno récord de Avengers: Doomsday.\n\nEl mensaje llega pocos días después de la premiere mundial de la película en el Intuit Dome de Inglewood, California, a la que asistió el 14 de diciembre. Aunque muchos fans lo interpretaron como una despedida, Hemsworth no ha confirmado que deje el papel.",
-      "imagen": "https://images.hellomagazine.com/horizon/landscape/1200/df6840c644ed-gettyimages-2309961272.jpg",
-      "link": "https://www.gamesradar.com/entertainment/marvel-movies/chris-hemsworth-says-its-been-an-absolute-honor-and-privilege-to-play-thor-in-emotional-post-avengers-doomsday-statement/"
+      "fuente": "El Universo",
+      "fecha": 1798469100000,
+      "seccion": "mundo",
+      "titulo": "Cuba rompe relaciones diplomáticas con Estados Unidos",
+      "texto": "Cuba anunció este lunes 28 de diciembre la ruptura de sus relaciones diplomáticas con Estados Unidos, horas después del ataque militar contra instalaciones en la bahía de La Habana. El canciller Bruno Rodríguez informó que se fijará un plazo para que el personal diplomático estadounidense salga del país y que quedan suspendidos los vuelos de devolución de migrantes cubanos.\n\nRodríguez negó que la decisión busque escalar el conflicto y pidió que la Asamblea General y el Consejo de Seguridad de la ONU aborden el caso de forma extraordinaria. También rechazó que en el lugar atacado hubiera armamento ofensivo y advirtió que la isla responderá con fuerza si hay nuevas agresiones.",
+      "imagen": "https://www.eluniverso.com/resizer/v2/XONZXLH6ZRAQ5H53C5IPQCCKCU.jpg?auth=10606d5aa3776ff11e3dafdac941873b1982599e60df192d5f02eef0b5ada92a&width=1004&height=670&quality=75&smart=true",
+      "link": "https://www.eluniverso.com/internacional/latinoamerica/cuba-rompe-relaciones-diplomaticas-con-estados-unidos-tras-ataque-militar-en-la-habana-nota/"
     },
     {
-      "id": "cmp-zelda-live-action-primer-trailer",
-      "origen": "Cerebros",
-      "fuente": "Yahoo",
-      "fecha": 1797948300000,
-      "seccion": "pop",
-      "titulo": "Nintendo estrena el primer tráiler de la película de Zelda",
-      "texto": "Nintendo presentó este martes, durante un Nintendo Direct, el primer adelanto de la película en acción real de The Legend of Zelda, con las primeras imágenes de Link, la princesa Zelda y Ganondorf. Benjamin Evan Ainsworth interpreta a Link, Bo Bragason a Zelda y Uli Latukefu a Ganondorf, bajo la dirección de Wes Ball.\n\nEl tráiler también muestra al fallecido Sam Neill como el rey Rhoam de Hyrule, padre de Zelda, en lo que será su último papel en cine; el actor murió en julio a los 78 años tras terminar el rodaje. La cinta, producida junto con Sony, llegará a los cines el 30 de abril de 2027.",
-      "imagen": "https://s.yimg.com/lo/mysterio/api/813eea79fe845b72118ac151deb19e64eed262488fcc6e3b9c5ccd34cea928f8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-zelda-movie-trailer_7184.jpg",
-      "link": "https://www.yahoo.com/entertainment/movies/article/nintendos-epic-1st-legend-of-zelda-trailer-showcases-sam-neills-final-movie-role-143537620.html"
-    },
-    {
-      "id": "cmp-meta-muse-network-agentes-ia",
-      "origen": "Cerebros",
-      "fuente": "Engadget",
-      "fecha": 1797921780000,
-      "seccion": "ciencia",
-      "titulo": "Meta lanza Muse Network: asistentes de IA que se ponen de acuerdo",
-      "texto": "Meta presentó Muse Network, una función que conecta a los agentes personales de inteligencia artificial Muse de distintos usuarios para que comparen agendas, se pasen información y organicen planes en común, como quién recoge a los niños o cuándo verse.\n\nLa conexión solo funciona si ambas personas usan Muse y aprueban el enlace; cada usuario decide con quién se conecta y qué puede compartir su asistente. Meta adelantó que la función llegará después a WhatsApp, sin fecha definida.",
-      "imagen": "https://www.engadget.com/img/gallery/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/l-intro-1797896913.jpg",
-      "link": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/"
-    },
-    {
-      "id": "cmp-fofo-marquez-amparo-reducen-condena",
-      "origen": "Cerebros",
-      "fuente": "Telediario",
-      "fecha": 1797918900000,
+      "id": "cmp-sheinbaum-condena-ataque-eeuu-cuba",
+      "origen": "City Reynosa",
+      "fuente": "El Informador",
+      "fecha": 1798469040000,
       "seccion": "mexico",
-      "titulo": "Tribunal reduce la condena de 'Fofo' Márquez a 13 años y 4 meses",
-      "texto": "Un tribunal federal concedió un amparo a Rodolfo 'Fofo' Márquez y ordenó bajar su sentencia por tentativa de feminicidio de 17 años y seis meses a 13 años y cuatro meses. Los magistrados consideraron que la gravedad de la agresión se tomó en cuenta dos veces: para acreditar el delito y para aumentar la pena.\n\nEl Tribunal de Apelación de Tlalnepantla deberá recalcular la condena en la primera quincena de enero de 2027. Con el ajuste, su salida pasaría de octubre de 2041 a agosto de 2037; el amparo no lo deja libre y sigue preso en el penal de Molino de las Flores.",
-      "imagen": "https://cdn2.telediario.mx/uploads/media/2026/12/21/autoridades-informaron-cambio-condena-influencer-1.jpg",
-      "link": "https://www.telediario.mx/policia/caso-fofo-marquez-tribunal-federal-ordena-bajar-sentencia"
+      "titulo": "Sheinbaum condena el ataque de EE.UU. a Cuba y pide actuar a la ONU",
+      "texto": "La presidenta Claudia Sheinbaum condenó este lunes el ataque militar de Estados Unidos contra Cuba y pidió a la ONU actuar para preservar la paz. En su conferencia en Palacio Nacional leyó el posicionamiento de México, en el que exige respeto a la soberanía de la isla y que se detengan las acciones militares.\n\nLa mandataria consideró que el ataque es contrario al derecho internacional y recordó que la Constitución mexicana defiende la no intervención y la autodeterminación de los pueblos. México seguirá enviando ayuda humanitaria a la población cubana y se dijo dispuesto a facilitar una salida diplomática.",
+      "imagen": "https://www.informador.mx/__export/1798467398824/sites/elinformador/img/2026/12/28/cf33f2196a1dd8a81e9ec984f6859dd1e1d2fc5ew_version1798467094491.jpg_1646698612.jpg",
+      "link": "https://www.informador.mx/mexico/sheinbaum-condena-ataque-de-estados-unidos-contra-cuba-en-la-mananera-y-confirma-que-mexico-mantendra-la-ayuda-humanitaria-20261228-0036.html"
     },
     {
-      "id": "cmp-starship-vuelo-16-captura-super-heavy",
-      "origen": "Cerebros",
-      "fuente": "La Hora (EFE)",
-      "fecha": 1797911700000,
-      "seccion": "ciencia",
-      "titulo": "Starship despega en su vuelo 16 y la torre atrapa al Super Heavy",
-      "texto": "SpaceX lanzó el domingo desde Starbase, Texas, el vuelo 16 de Starship, un día después de lo previsto por una fuga en los sistemas de tierra. El propulsor Super Heavy regresó a la plataforma y fue atrapado por los brazos de la torre, la primera recuperación de un propulsor de tercera generación.\n\nLa nave colocó en órbita 24 satélites Starlink V3 y quedó en vuelo con un plan de unas 22 horas en el espacio. SpaceX intentará también recuperar la nave con la torre al cierre de la misión.",
-      "imagen": "https://lahora.gt/wp-content/uploads/sites/5/2026/12/6417811cf828d22067be8d725c92deb26bb70fcc.jpg",
-      "link": "https://lahora.gt/internacionales/agenciaefe/2026/12/21/el-starship-de-spacex-supera-con-exito-la-primera-fase-de-su-decimosexto-vuelo-de-prueba/"
+      "id": "cmp-eeuu-ataca-la-habana-cuba-astillero",
+      "origen": "City Reynosa",
+      "fuente": "Telemundo",
+      "fecha": 1798463880000,
+      "seccion": "mundo",
+      "titulo": "Estados Unidos ataca instalaciones militares en La Habana",
+      "texto": "Estados Unidos atacó durante la madrugada de este lunes instalaciones militares y un astillero en el puerto de La Habana. Donald Trump dijo que ordenó la operación para eliminar un programa cubano de drones y misiles; según el secretario de Defensa, Pete Hegseth, los bombardeos fueron ejecutados por aviones F-35.\n\nEl presidente cubano, Miguel Díaz-Canel, reportó una persona herida y daños en una instalación, y calificó el ataque como limitado pero injustificado. Trump advirtió que habrá un golpe más fuerte si la isla toma represalias. El espacio aéreo cubano fue cerrado por la autoridad de aviación estadounidense y se cancelaron los 24 vuelos previstos para hoy desde y hacia Cuba.",
+      "imagen": "https://media-cldnry.s-nbcnews.com/image/upload/c_fill,g_auto,w_1024,h_682/rockcms/2026-12/AP26362457750148-6b7162.jpg",
+      "link": "https://www.telemundo.com/noticias/noticias-telemundo/internacional/live-blog/cuba-ataque-eeuu-lo-ultimo-rcna616714"
     }
   ]
 }
