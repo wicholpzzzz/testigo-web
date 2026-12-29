@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-29T14:17:03.970Z",
+  "actualizado": "2026-12-29T14:58:22.670Z",
   "nota": "Lo llena cada 2-3 horas la tarea 'testigo-competencia-hoy': noticias que Cerebros y City Reynosa publicaron, con titular y texto propios de TESTIGO y foto de un medio. Se muestran 36 h en el apartado 'Cerebros / City Reynosa'.",
   "notas": [
+    {
+      "id": "cmp-norona-pareja-emma-ocampo-caida-ushuaia-argentina",
+      "origen": "Cerebros",
+      "fuente": "Grupo Marmor",
+      "fecha": 1798554600000,
+      "seccion": "mexico",
+      "titulo": "La pareja de Noroña sufre una caída en Ushuaia, Argentina",
+      "texto": "Emma Ocampo, pareja del senador Gerardo Fernández Noroña, cayó al suelo mientras ambos caminaban por una calle de Ushuaia, Argentina, donde pasan unos días de vacaciones. Un mexicano que grababa la escena comprobó que ella estuviera bien y después le reclamó al legislador de Morena por sus posturas sobre Cuba.\n\nEl video circula en redes sociales desde este martes 29 de diciembre. Medios que lo revisaron señalan que Ocampo se lastimó una rodilla, aunque no hay un reporte oficial sobre su estado. No es el primer encuentro de este tipo: el senador ya había sido encarado por otros connacionales durante el mismo viaje.",
+      "imagen": "https://grupomarmor.com.mx/storage/2026/12/increpan-a-norrona-en-argentina.jpg",
+      "link": "https://grupomarmor.com.mx/2026/12/29/video-norona-vuelve-a-ser-increpado-en-argentina-y-ahora-hasta-una-alcantarilla-se-suma-al-episodio/"
+    },
+    {
+      "id": "cmp-sheinbaum-ultima-mananera-2026-regresa-4-enero",
+      "origen": "Cerebros",
+      "fuente": "Infobae",
+      "fecha": 1798553760000,
+      "seccion": "mexico",
+      "titulo": "Sheinbaum dará su última mañanera de 2026 este miércoles",
+      "texto": "La presidenta Claudia Sheinbaum confirmó que la conferencia del miércoles 30 de diciembre será la última de 2026. No habrá mañanera el jueves 31 ni el viernes 1 de enero, y las conferencias se reanudarán el lunes 4 de enero de 2027.\n\nLa decisión se tomó este martes en Palacio Nacional, después de que la mandataria pidió a los reporteros votar si querían trabajar el último día del año; la mayoría prefirió el descanso. Sheinbaum adelantó que recibirá el Año Nuevo con su familia en Palacio Nacional.",
+      "imagen": "https://www.infobae.com/resizer/v2/WUER3YFQ55HT3HVADW4JD2HAKA.jpg?auth=7a7f96e7355309dbc92337ef2e1bb24afee422573624914b672279bee9d75b49&smart=true&width=1200&height=630&quality=85",
+      "link": "https://www.infobae.com/mexico/2026/12/29/sheinbaum-celebrara-ano-nuevo-con-puente-largo-en-palacio-nacional-suspende-la-mananera-hasta-el-4-de-enero/"
+    },
     {
       "id": "cmp-papa-leon-xiv-perro-max-chow-chow",
       "origen": "Cerebros",
