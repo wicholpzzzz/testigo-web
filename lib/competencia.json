@@ -1,7 +1,40 @@
 {
-  "actualizado": "2026-12-29T17:57:46.902Z",
+  "actualizado": "2026-12-29T20:07:41.778Z",
   "nota": "Lo llena cada 2-3 horas la tarea 'testigo-competencia-hoy': noticias que Cerebros y City Reynosa publicaron, con titular y texto propios de TESTIGO y foto de un medio. Se muestran 36 h en el apartado 'Cerebros / City Reynosa'.",
   "notas": [
+    {
+      "id": "cmp-clint-eastwood-ultima-foto-hija-francesca",
+      "origen": "Cerebros",
+      "fuente": "TMZ",
+      "fecha": 1798573440000,
+      "seccion": "hollywood",
+      "titulo": "Hija de Clint Eastwood publica la última foto que le tomó a su padre",
+      "texto": "Francesca Eastwood publicó en Instagram la última fotografía que le tomó a su padre, Clint Eastwood, con una cámara de rollo que él mismo le había regalado. En la imagen, el actor aparece al aire libre, con barba blanca y camisa a cuadros.\n\nEl actor y director murió el 22 de diciembre a los 96 años, por causas naturales, en su rancho de Carmel, California. En su mensaje, Francesca agradeció las muestras de cariño y escribió que su padre pertenece al mundo entero. Su última película como director fue Jurado No. 2, estrenada en 2024.",
+      "imagen": "https://imagez.tmz.com/image/04/16by9/2026/12/29/0428214f4a0e4abeb69cdc145bace5c7_xl.jpg",
+      "link": "https://www.tmz.com/2026/12/29/clint-eastwood-daughter-francesca-posts-last-photo-of-dad/"
+    },
+    {
+      "id": "cmp-norona-responde-caida-emma-ocampo-esta-bien",
+      "origen": "Cerebros",
+      "fuente": "El Financiero",
+      "fecha": 1798573140000,
+      "seccion": "mexico",
+      "titulo": "Noroña dice que su pareja está bien y critica a quien grabó la caída",
+      "texto": "El senador Gerardo Fernández Noroña informó que su pareja, Emma Ocampo, se encuentra bien tras la caída que sufrió en una calle de Ushuaia, Argentina. Lo hizo al publicar una foto de ambos en el glaciar Martial, cerca de esa ciudad, donde también insistió en que en Cuba manda el pueblo cubano.\n\nEl legislador de Morena criticó al mexicano que difundió el video y le reclamó por su postura sobre Cuba: lo llamó priista y calificó de misóginos los comentarios sobre la caída. También negó que la pareja caminara de prisa para evitar los reclamos. Días antes, otros mexicanos lo habían cuestionado durante el mismo viaje.",
+      "imagen": "https://www.elfinanciero.com.mx/resizer/v2/RH3B7DDAJJAWLEGSAL4SINTV24.jpeg?smart=true&auth=f3f7897514ac74d7f2eda769afec0b29afcc8a94a0a65888686880799533928a&width=1200&height=630",
+      "link": "https://www.elfinanciero.com.mx/nacional/2026/12/29/lo-esperan-en-cuba-mexicano-encara-a-fernandez-norona-en-calles-de-argentina/"
+    },
+    {
+      "id": "cmp-sheinbaum-responde-trump-carteles-haciendo-trabajo",
+      "origen": "City Reynosa",
+      "fuente": "Línea Directa",
+      "fecha": 1798569780000,
+      "seccion": "mexico",
+      "titulo": "Sheinbaum responde a Trump: “Estamos haciendo nuestro trabajo”",
+      "texto": "La presidenta Claudia Sheinbaum respondió este martes a Donald Trump, quien un día antes dijo que los cárteles controlan México y que ella debería ocuparse de sus propios asuntos. En su conferencia en Palacio Nacional afirmó que su gobierno ya se encarga del problema y que Trump lo sabe por la coordinación entre ambos países.\n\nSheinbaum sostuvo que esa cooperación no impide a México fijar su postura, en referencia a su condena al ataque de Estados Unidos a Cuba. No se pronunció de forma directa sobre la advertencia de Trump de actuar por tierra contra los cárteles. En enero presentará los resultados de seguridad de 2026, con cifras de homicidios y delitos de alto impacto.",
+      "imagen": "https://media.lineadirectaportal.com/2026/12/Captura-de-pantalla-2026-12-29-085422-djxl97.webp",
+      "link": "https://lineadirectaportal.com/mexico/nos-encargamos-de-los-carteles-y-el-lo-sabe-sheinbaum-responde-a-trump-2026-12-29__1756352"
+    },
     {
       "id": "cmp-ro-khanna-juicio-politico-trump-ataque-cuba",
       "origen": "City Reynosa",
