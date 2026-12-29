@@ -1,7 +1,40 @@
 {
-  "actualizado": "2026-12-29T14:58:22.670Z",
+  "actualizado": "2026-12-29T17:57:46.902Z",
   "nota": "Lo llena cada 2-3 horas la tarea 'testigo-competencia-hoy': noticias que Cerebros y City Reynosa publicaron, con titular y texto propios de TESTIGO y foto de un medio. Se muestran 36 h en el apartado 'Cerebros / City Reynosa'.",
   "notas": [
+    {
+      "id": "cmp-ro-khanna-juicio-politico-trump-ataque-cuba",
+      "origen": "City Reynosa",
+      "fuente": "The Hill",
+      "fecha": 1798565220000,
+      "seccion": "eeuu",
+      "titulo": "Ro Khanna pide juicio político contra Trump por el ataque a Cuba",
+      "texto": "El congresista demócrata Ro Khanna, de California, pidió que el nuevo Congreso de Estados Unidos inicie un juicio político contra Donald Trump por ordenar el ataque militar a Cuba. Dijo que debe ser lo primero que haga su partido al asumir el 3 de enero y calificó los bombardeos de ilegales e inmorales.\n\nLa propuesta es de Khanna y no hay un proceso abierto. Los demócratas tendrán en enero los votos necesarios en la Cámara de Representantes, pero para destituir al presidente se requieren dos tercios del Senado. Trump ya enfrentó dos juicios políticos en su primer mandato y en ambos fue absuelto.",
+      "imagen": "https://thehill.com/wp-content/uploads/sites/2/2026/12/khannaro_120226gn06_w.jpg?w=1280",
+      "link": "https://thehill.com/homenews/house/6304451-khanna-calls-democrats-impeach-trump/"
+    },
+    {
+      "id": "cmp-musk-zuckerberg-altman-audiencia-congreso-ia-febrero",
+      "origen": "Cerebros",
+      "fuente": "CBS News",
+      "fecha": 1798563840000,
+      "seccion": "eeuu",
+      "titulo": "Musk, Zuckerberg y Altman declararán ante el Congreso sobre IA",
+      "texto": "Los directores de cinco de las principales empresas de inteligencia artificial comparecerán el 9 de febrero ante el Comité de Energía y Comercio de la Cámara de Representantes de Estados Unidos. Son Elon Musk, de SpaceX; Mark Zuckerberg, de Meta; Sam Altman, de OpenAI; Sundar Pichai, de Google, y Dario Amodei, de Anthropic.\n\nLa audiencia fue anunciada este martes por el demócrata Frank Pallone, quien presidirá el comité a partir del nuevo año. El legislador dijo que el Congreso tiene la responsabilidad de fijar reglas para esta tecnología y que espera la colaboración de las compañías.",
+      "imagen": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/29/97b11bdb-636b-4d1a-b4ca-ea6aed5aab06/thumbnail/1200x630/27efdef6cd17969a8e25eee5eb1467b8/gettyimages-2297781337.jpg",
+      "link": "https://www.cbsnews.com/news/ai-ceos-to-testify-before-congress-in-february/"
+    },
+    {
+      "id": "cmp-spacex-lunarlink-red-satelites-luna",
+      "origen": "Cerebros",
+      "fuente": "Tesla North",
+      "fecha": 1798561320000,
+      "seccion": "ciencia",
+      "titulo": "SpaceX presenta Lunarlink, una red de 605 satélites para la Luna",
+      "texto": "SpaceX confirmó este martes el desarrollo de Lunarlink, una red basada en la tecnología de Starlink para dar conexión de alta velocidad en la superficie de la Luna y en el trayecto desde la Tierra. La empresa pidió permiso a la Comisión Federal de Comunicaciones de Estados Unidos para operar 605 satélites.\n\nDe ese total, 288 girarían alrededor de la Luna y 317 se ubicarían en el espacio entre ambos cuerpos para atender a las tripulaciones de Starship y otras naves. La solicitud aún no ha sido aprobada y la compañía no ha dado una fecha de lanzamiento.",
+      "imagen": "https://cdn.teslanorth.com/wp-content/uploads/2026/05/starlink-moon-2.jpeg",
+      "link": "https://teslanorth.com/2026/12/29/spacex-lunarlink-moon-satellites-fcc/"
+    },
     {
       "id": "cmp-norona-pareja-emma-ocampo-caida-ushuaia-argentina",
       "origen": "Cerebros",
