@@ -1,7 +1,73 @@
 {
-  "actualizado": "2026-12-28T22:56:59.271Z",
+  "actualizado": "2026-12-29T14:17:03.970Z",
   "nota": "Lo llena cada 2-3 horas la tarea 'testigo-competencia-hoy': noticias que Cerebros y City Reynosa publicaron, con titular y texto propios de TESTIGO y foto de un medio. Se muestran 36 h en el apartado 'Cerebros / City Reynosa'.",
   "notas": [
+    {
+      "id": "cmp-papa-leon-xiv-perro-max-chow-chow",
+      "origen": "Cerebros",
+      "fuente": "Quotidiano Nazionale",
+      "fecha": 1798552860000,
+      "seccion": "mundo",
+      "titulo": "El papa León XIV recibe de regalo a Max, un cachorro chow chow",
+      "texto": "El papa León XIV tiene un nuevo compañero en el Vaticano: Max, un cachorro de raza chow chow y pelaje blanco que le regalaron tras su viaje a Perú. La noticia la dio a conocer el noticiero italiano Tg5 el 27 de diciembre.\n\nEl perro vive en el apartamento pontificio, al cuidado de las religiosas, y también corre por los jardines de Castel Gandolfo. Según la prensa italiana, su llegada es una excepción al reglamento de Pablo VI, que no permite animales domésticos en esas habitaciones. El papa ya había recibido como obsequio un caballo árabe llamado Proton.",
+      "imagen": "https://www.quotidiano.net/image-service/view/acePublic/alias/contentid/NzU0ZmRiYmUtM2YzMC00/0/max-il-cane-del-papa.webp?f=16%3A9&q=0.75&w=1200",
+      "link": "https://www.quotidiano.net/cronaca/max-il-cane-di-papa-leone-xiv-t5fu15vg"
+    },
+    {
+      "id": "cmp-julian-quinones-instagram-inactiva",
+      "origen": "Cerebros",
+      "fuente": "Infobae",
+      "fecha": 1798532340000,
+      "seccion": "deportes",
+      "titulo": "La cuenta de Instagram de Julián Quiñones deja de estar activa",
+      "texto": "La cuenta de Instagram del delantero mexicano Julián Quiñones ya no aparecía activa la mañana de este martes 29 de diciembre, un día después de que se anunciara la muerte de su esposa, Ana Gabriela Amato. Antes, el futbolista había puesto su perfil en privado.\n\nNo se ha confirmado si la eliminó o si la desactivó de forma temporal, y el jugador no ha hecho declaraciones públicas. Su club, el Al-Qadsiah de Arabia Saudita, pidió respetar la privacidad de la familia durante el duelo.",
+      "imagen": "https://media.bolavip.com/wp-content/uploads/sites/23/2026/12/28162042/Screenshot_2026-12-28-16-20-20-14_1c337646f29875672b5a61192b9010f9-e1798496464391-1200x740.webp",
+      "link": "https://www.infobae.com/mexico/2026/12/29/ana-gabriela-amato-esposa-de-julian-quinones-habria-sido-hospitalizada-por-un-desvanecimiento-antes-de-morir/"
+    },
+    {
+      "id": "cmp-lupillo-rivera-operado-vesicula-monterrey",
+      "origen": "Cerebros",
+      "fuente": "El Financiero",
+      "fecha": 1798517940000,
+      "seccion": "hollywood",
+      "titulo": "Operan a Lupillo Rivera para retirarle la vesícula en Monterrey",
+      "texto": "Lupillo Rivera fue operado este lunes 28 de diciembre en Monterrey para retirarle la vesícula, que tenía inflamada. El cantante informó en Instagram que ya salió del quirófano, que todo resultó bien y que está en recuperación. También agradeció al equipo médico y a sus seguidores.\n\nHabía ingresado al hospital el domingo por un fuerte dolor abdominal, un día después de ofrecer un concierto en Juárez, Nuevo León. Por ese motivo canceló su presentación en la Feria Regional de Matehuala, en San Luis Potosí.",
+      "imagen": "https://grupomarmor.com.mx/storage/2026/12/lupillo.webp",
+      "link": "https://www.elfinanciero.com.mx/espectaculos/2026/12/28/operan-de-emergencia-a-lupillo-rivera-tras-cancelar-concierto/"
+    },
+    {
+      "id": "cmp-unicornio-negro-brujo-mayor-catemaco-asesinado",
+      "origen": "City Reynosa",
+      "fuente": "Milenio",
+      "fecha": 1798514220000,
+      "seccion": "mexico",
+      "titulo": "Asesinan al “Unicornio Negro”, Brujo Mayor de Catemaco, y a su esposa",
+      "texto": "Edwin Jaziel Baxín Sánchez, conocido como “Unicornio Negro” y Brujo Mayor de Catemaco, murió junto con su esposa tras un ataque armado la noche del lunes 28 de diciembre en Catemaco, Veracruz. La pareja viajaba en una camioneta blanca cuando hombres armados le dispararon a la entrada del municipio. Ambos fueron llevados al hospital, donde fallecieron.\n\nLa Fiscalía de Veracruz abrió una carpeta de investigación por homicidio doloso calificado. Hasta los primeros reportes no había detenidos ni un móvil confirmado. Baxín tenía cientos de miles de seguidores en redes sociales, donde difundía temas esotéricos y ofrecía consultas y rituales.",
+      "imagen": "https://cdn.milenio.com/uploads/media/2026/12/28/atacan-al-brujo-mayor-y.jpg",
+      "link": "https://www.milenio.com/espectaculos/famosos/balean-al-brujo-unicornio-negro-de-catemaco-y-esposa"
+    },
+    {
+      "id": "cmp-punch-mono-estatua-bronce-zoologico-ichikawa",
+      "origen": "Cerebros",
+      "fuente": "Tokyo Sports",
+      "fecha": 1798513020000,
+      "seccion": "mundo",
+      "titulo": "El mono Punch tendrá una estatua en su zoológico de Japón",
+      "texto": "El zoológico de Ichikawa, en Japón, planea colocar una estatua de Punch, el macaco que se hizo famoso en todo el mundo por abrazar un peluche. Lo anunció el alcalde de la ciudad, Ko Tanaka, quien dijo que quiere que la gente pueda seguir viéndolo siempre. Todavía no se informa la fecha ni el diseño.\n\nPunch murió el 11 de diciembre, dos días después de ser aislado por falta de apetito y problemas digestivos. Su madre lo había rechazado al nacer y lo criaron los cuidadores del zoológico. La ciudad le hará una despedida pública el 6 de febrero de 2027, con una exposición de fotos y videos.",
+      "imagen": "https://media.image.infoseek.co.jp/isnews/photos/tospo/tospo_1510109115819556953_0-enlarge.jpg",
+      "link": "https://news.infoseek.co.jp/article/tospo_1510109115819556953/"
+    },
+    {
+      "id": "cmp-reynosa-detenido-robo-smart-anzalduas-canal",
+      "origen": "City Reynosa",
+      "fuente": "Hora Cero",
+      "fecha": 1798507500000,
+      "seccion": "reynosa",
+      "titulo": "Detienen a presunto ladrón que huyó por el canal Anzaldúas en Reynosa",
+      "texto": "La Guardia Estatal detuvo en Reynosa a un hombre de 50 años señalado por robar mercancía en la tienda Smart de Anzaldúas. De acuerdo con información preliminar, los guardias de seguridad lo habían retenido, pero logró escapar y se metió al canal Anzaldúas para evadir a los policías.\n\nLos agentes lo buscaron por las orillas y entraron al agua para detenerlo. El hombre, cuya identidad no se dio a conocer, quedó a disposición de la Fiscalía de Tamaulipas. No se ha informado qué mercancía se habría llevado ni cuánto valía.",
+      "imagen": "https://horacero.com.mx/wp-content/uploads/2026/12/presunto-ladron-canal-anzalduas.webp",
+      "link": "https://horacero.com.mx/reynosa/presunto-ladron-canal"
+    },
     {
       "id": "cmp-muere-ana-gabriela-amato-esposa-julian-quinones",
       "origen": "Cerebros",
