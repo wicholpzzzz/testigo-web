@@ -1,7 +1,29 @@
 {
-  "actualizado": "2026-12-29T20:07:41.778Z",
+  "actualizado": "2026-12-29T22:57:23.580Z",
   "nota": "Lo llena cada 2-3 horas la tarea 'testigo-competencia-hoy': noticias que Cerebros y City Reynosa publicaron, con titular y texto propios de TESTIGO y foto de un medio. Se muestran 36 h en el apartado 'Cerebros / City Reynosa'.",
   "notas": [
+    {
+      "id": "cmp-1x-neo-robot-humanoide-primeras-entregas",
+      "origen": "Cerebros",
+      "fuente": "AI Insider",
+      "fecha": 1798577940000,
+      "seccion": "ciencia",
+      "titulo": "1X entrega sus primeros robots humanoides Neo para el hogar",
+      "texto": "La empresa de robótica 1X informó que ya entregó las primeras unidades de Neo, su robot humanoide para el hogar. Llegaron en diciembre a casas del área de la bahía de San Francisco, a un grupo reducido de amigos y familiares de sus empleados que lo habían reservado.\n\nEn 2027 seguirán los desarrolladores, primero en esa misma zona y después en Los Ángeles. Para el resto de los hogares todavía no hay fecha. Según la compañía, Neo superó las 10,000 reservaciones en los primeros cinco días de preventa, en 2025. 1X no ha dicho cuántos robots entregó.",
+      "imagen": "https://theaiinsider.tech/wp-content/uploads/2026/12/End-of-Year-Cover.jpg",
+      "link": "https://theaiinsider.tech/2026/12/29/1x-begins-neo-humanoid-deliveries-to-friends-and-family-plans-wider-rollout-in-2027/"
+    },
+    {
+      "id": "cmp-sheinbaum-pronostico-2027-mas-bienestar-menos-inseguridad",
+      "origen": "Cerebros",
+      "fuente": "Expansión Política",
+      "fecha": 1798575180000,
+      "seccion": "mexico",
+      "titulo": "Sheinbaum prevé para 2027 “más bienestar, menos inseguridad”",
+      "texto": "La presidenta Claudia Sheinbaum resumió así lo que espera para México en 2027: “Más bienestar, menos inseguridad y violencia”. Lo dijo este martes 29 de diciembre en su conferencia matutina, al responder sobre una encuesta de Ipsos.\n\nEn ese sondeo, 85% de los mexicanos consultados cree que 2027 será mejor que 2026, lo que coloca al país en el tercer lugar de optimismo entre 30 naciones. Sheinbaum adelantó que en las primeras semanas de enero presentará su programa de seguridad para 2027 y un balance de los resultados de este año.",
+      "imagen": "https://cdn-3.expansion.mx/dims4/default/9dc9b97/2147483647/strip/true/crop/2560x1344+0+182/resize/1200x630!/format/jpg/quality/80/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F0f%2F63%2Fe2a8d5ea495a817f63594c1fbe72%2Fclaudia-sheinbaum-pronostico-mexico-2027-mananera.jpeg",
+      "link": "https://politica.expansion.mx/presidencia/2026/12/29/claudia-sheinbaum-mexico-2027-bienestar-seguridad"
+    },
     {
       "id": "cmp-clint-eastwood-ultima-foto-hija-francesca",
       "origen": "Cerebros",
