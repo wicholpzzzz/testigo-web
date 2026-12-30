@@ -1,7 +1,40 @@
 {
-  "actualizado": "2026-12-30T18:01:11.457Z",
+  "actualizado": "2026-12-30T20:00:47.239Z",
   "nota": "Lo llena cada 2-3 horas la tarea 'testigo-competencia-hoy': noticias que Cerebros y City Reynosa publicaron, con titular y texto propios de TESTIGO y foto de un medio. Se muestran 36 h en el apartado 'Cerebros / City Reynosa'.",
   "notas": [
+    {
+      "id": "cmp-sheinbaum-mensaje-ano-nuevo-2027-ultima-mananera",
+      "origen": "City Reynosa",
+      "fuente": "Viva la Noticia",
+      "fecha": 1798659840000,
+      "seccion": "mexico",
+      "titulo": "Sheinbaum desea feliz 2027 a los mexicanos en su última mañanera del año",
+      "texto": "La presidenta Claudia Sheinbaum cerró este miércoles su última conferencia matutina de 2026 con un mensaje de Año Nuevo para los mexicanos que viven en el país y para los que están en el extranjero. Les deseó que 2027 sea un año muy bueno.\n\nTambién agradeció a quienes trabajarán durante el cambio de año: Fuerzas Armadas, policías, personal de salud y equipos de emergencia. Al final se tomó una foto con asistentes a la conferencia. No habrá mañanera el 31 de diciembre ni el 1 de enero; se reanuda el lunes 4.",
+      "imagen": "https://vivalanoticia.mx/wp-content/uploads/2026/12/image-2026-12-30T101129.529.jpg",
+      "link": "https://vivalanoticia.mx/feliz-2027-sheinbaum-despide-el-ano-con-mensaje-a-los-mexicanos-y-foto-con-la-prensa-en-la-ultima-mananera/"
+    },
+    {
+      "id": "cmp-lilly-tellez-critica-sheinbaum-trump-economia-cuba",
+      "origen": "City Reynosa",
+      "fuente": "Infobae",
+      "fecha": 1798657920000,
+      "seccion": "mexico",
+      "titulo": "Lilly Téllez acusa a Sheinbaum de arriesgar la economía por Trump",
+      "texto": "La senadora panista Lilly Téllez acusó a la presidenta Claudia Sheinbaum de poner en riesgo la economía de los mexicanos por sus diferencias con Donald Trump. En un mensaje en X la llamó “cabeza caliente” y le pidió concentrarse en defender los intereses de México ante su socio más importante.\n\nLa crítica llegó después de que Sheinbaum condenara el ataque militar de Estados Unidos contra Cuba del 28 de diciembre. Trump dijo que la mandataria es su amiga y le recomendó ocuparse de la seguridad de su país; ella respondió que México está haciendo su trabajo contra el crimen organizado.",
+      "imagen": "https://www.infobae.com/resizer/v2/J67TM5KXOVFEROWUCW4ORZZPN4.jpg?auth=15ec511b22249ad64e491adf990005def35e224962d46b67fb0bdcf7674ef3de&smart=true&width=1200&height=675&quality=85",
+      "link": "https://www.infobae.com/mexico/2026/12/29/lilly-tellez-acusa-a-sheinbaum-de-arriesgar-la-economia-de-mexico-por-diferencias-con-trump/"
+    },
+    {
+      "id": "cmp-sheinbaum-no-necesitamos-escudo-de-las-americas",
+      "origen": "City Reynosa",
+      "fuente": "El Universal",
+      "fecha": 1798655280000,
+      "seccion": "mexico",
+      "titulo": "Sheinbaum: México no necesita del Escudo de las Américas",
+      "texto": "La presidenta Claudia Sheinbaum afirmó este miércoles que México no necesita sumarse al Escudo de las Américas, la iniciativa de Donald Trump en la que participan 14 países de América Latina y el Caribe. Explicó que su gobierno ya tiene comunicación directa y fluida con Estados Unidos en seguridad y comercio.\n\nTambién descartó formar un bloque latinoamericano para hacerle contrapeso. Señaló que para eso existe la CELAC, que decide por consenso, y dijo que le gustaría verla fortalecida, aunque reconoció que las diferencias políticas entre los gobiernos le han restado capacidad de convocatoria.",
+      "imagen": "https://www.eluniversal.com.mx/resizer/v2/COEEIDIZOJGNPKQ3RYJYLGHJFY.jpg?auth=8d57504d12cd19717ce4cdd71e8654c4721100bf7fb5a0b513e40651ae818d2c",
+      "link": "https://www.eluniversal.com.mx/nacion/no-necesitamos-del-escudo-de-las-americas-dice-sheinbaum-descarta-impulsar-un-bloque-latinoamericano/"
+    },
     {
       "id": "cmp-sheinbaum-ayuda-humanitaria-cuba-no-tiene-corazon",
       "origen": "Cerebros",
