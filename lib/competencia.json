@@ -1,7 +1,62 @@
 {
-  "actualizado": "2026-12-30T20:00:47.239Z",
+  "actualizado": "2026-12-30T22:22:58.568Z",
   "nota": "Lo llena cada 2-3 horas la tarea 'testigo-competencia-hoy': noticias que Cerebros y City Reynosa publicaron, con titular y texto propios de TESTIGO y foto de un medio. Se muestran 36 h en el apartado 'Cerebros / City Reynosa'.",
   "notas": [
+    {
+      "id": "cmp-reynosa-incendio-motores-de-reynosa-179-evacuados",
+      "origen": "City Reynosa",
+      "fuente": "Milenio",
+      "fecha": 1798668720000,
+      "seccion": "reynosa",
+      "titulo": "Evacúan a 179 trabajadores por incendio en maquiladora de Reynosa",
+      "texto": "Un incendio en la empresa Motores de Reynosa, ubicada en el Parque Industrial del Norte, obligó a desalojar a 179 trabajadores este miércoles 30 de diciembre. El fuego comenzó en el área del horno de barnizado y el humo se extendió por el interior de la planta.\n\nLa brigada interna de la empresa controló las llamas y no se reportaron personas lesionadas.",
+      "imagen": "https://cdn.milenio.com/uploads/media/2026/12/30/humo-extendio-interior-motores-reynosa.jpg",
+      "link": "https://www.milenio.com/comunidad/incendio-motores-reynosa-obliga-evacuar-trabajadores"
+    },
+    {
+      "id": "cmp-titanic-sale-top-10-taquilla-eeuu-avengers-doomsday",
+      "origen": "Cerebros",
+      "fuente": "Collider",
+      "fecha": 1798668000000,
+      "seccion": "pop",
+      "titulo": "Avengers: Doomsday saca a Titanic del top 10 de taquilla en EE.UU.",
+      "texto": "Titanic dejó de estar entre las 10 películas más taquilleras de la historia en Estados Unidos, por primera vez en casi 29 años. La desplazó Avengers: Doomsday, que en 12 días en cines llegó a 681.4 millones de dólares en ese país.\n\nLa cinta de James Cameron acumula 674.4 millones y queda en el lugar 11. El décimo puesto es ahora de Avengers: Infinity War, con 678.8 millones.",
+      "imagen": "https://cdn.abcotvs.com/dip/images/20182874_AP26341708807276-1.jpg?w=1600",
+      "link": "https://collider.com/avengers-doomsday-overtakes-titanic-infinity-war-domestic-box-office/"
+    },
+    {
+      "id": "cmp-johnny-depp-negocia-jack-sparrow-piratas-del-caribe-6",
+      "origen": "Cerebros",
+      "fuente": "Yahoo Entertainment",
+      "fecha": 1798667760000,
+      "seccion": "hollywood",
+      "titulo": "Johnny Depp negocia volver como Jack Sparrow en Piratas del Caribe 6",
+      "texto": "Johnny Depp está en conversaciones para interpretar de nuevo a Jack Sparrow en la sexta película de Piratas del Caribe, según información de Deadline. Margot Robbie sería la protagonista y Sparrow tendría un papel menor, aunque esencial para la historia.\n\nEl regreso todavía no está cerrado y Disney no ha anunciado fecha de estreno. El productor Jerry Bruckheimer ya había confirmado en agosto que había pláticas con el actor, cuya última aparición en la saga fue en 2017.",
+      "imagen": "https://deadline.com/wp-content/uploads/2026/11/GettyImages-2304355115.jpg?w=1600",
+      "link": "https://www.yahoo.com/entertainment/movies/articles/margot-robbie-leads-pirates-caribbean-184654730.html"
+    },
+    {
+      "id": "cmp-pedro-pascal-responde-criticas-behemoth-fracaso",
+      "origen": "Cerebros",
+      "fuente": "Variety",
+      "fecha": 1798667640000,
+      "seccion": "hollywood",
+      "titulo": "Pedro Pascal responde a quien llamó fracaso a su película Behemoth",
+      "texto": "Pedro Pascal contestó en Instagram a un usuario que calificó de fracaso su nueva película, Behemoth. El actor le escribió que no ha oído nada sobre él y que no cree que eso vaya a pasar. También respondió a otra persona que se burló de la recaudación.\n\nLa cinta suma alrededor de 9 millones de dólares en el mundo, frente a un presupuesto cercano a los 40 millones. Pascal interpreta a un violonchelista y está nominado al Globo de Oro como mejor actor de drama por ese papel.",
+      "imagen": "https://images.thebrag.com/cdn-cgi/image/fit=crop,width=1200,height=628/https://images-r2-1.thebrag.com/var/uploads/2026/12/P1090LII.jpg",
+      "link": "https://au.variety.com/2026/film/news/pedro-pascal-haters-movie-flop-behemoth-doomsday-44099/"
+    },
+    {
+      "id": "cmp-sheinbaum-six-seven-gracias-2026-hola-2027",
+      "origen": "Cerebros",
+      "fuente": "La Razón",
+      "fecha": 1798665240000,
+      "seccion": "mexico",
+      "titulo": "Sheinbaum despide 2026 en Instagram con el gesto “six seven”",
+      "texto": "La presidenta Claudia Sheinbaum publicó en Instagram una foto para despedir el año con el mensaje “¡Gracias, 2026! ¡Hola, 2027!”. En la imagen aparece con las palmas hacia arriba, con el 2026 sobre una mano y el 7 sobre la otra.\n\nLa foto juega con el “six seven”, una expresión viral en TikTok que niños y jóvenes le pidieron hacer durante sus giras de este año.",
+      "imagen": "https://www.razon.com.mx/resizer/v2/6CTQW762RFD5DLDIBMUHUKCTTQ.jpg?auth=30a996365f0ac85ac9cff262c83be3d7f308ab94cc1354cec51016eca57ab72f&focal=688%2C177&width=1200&height=630&quality=85",
+      "link": "https://www.razon.com.mx/mexico/2026/12/30/gracias-2026-hola-2027-sheinbaum-despide-el-ano-con-mensaje-en-redes/"
+    },
     {
       "id": "cmp-sheinbaum-mensaje-ano-nuevo-2027-ultima-mananera",
       "origen": "City Reynosa",
@@ -265,17 +320,6 @@
       "texto": "El papa León XIV tiene un nuevo compañero en el Vaticano: Max, un cachorro de raza chow chow y pelaje blanco que le regalaron tras su viaje a Perú. La noticia la dio a conocer el noticiero italiano Tg5 el 27 de diciembre.\n\nEl perro vive en el apartamento pontificio, al cuidado de las religiosas, y también corre por los jardines de Castel Gandolfo. Según la prensa italiana, su llegada es una excepción al reglamento de Pablo VI, que no permite animales domésticos en esas habitaciones. El papa ya había recibido como obsequio un caballo árabe llamado Proton.",
       "imagen": "https://www.quotidiano.net/image-service/view/acePublic/alias/contentid/NzU0ZmRiYmUtM2YzMC00/0/max-il-cane-del-papa.webp?f=16%3A9&q=0.75&w=1200",
       "link": "https://www.quotidiano.net/cronaca/max-il-cane-di-papa-leone-xiv-t5fu15vg"
-    },
-    {
-      "id": "cmp-julian-quinones-instagram-inactiva",
-      "origen": "Cerebros",
-      "fuente": "Infobae",
-      "fecha": 1798532340000,
-      "seccion": "deportes",
-      "titulo": "La cuenta de Instagram de Julián Quiñones deja de estar activa",
-      "texto": "La cuenta de Instagram del delantero mexicano Julián Quiñones ya no aparecía activa la mañana de este martes 29 de diciembre, un día después de que se anunciara la muerte de su esposa, Ana Gabriela Amato. Antes, el futbolista había puesto su perfil en privado.\n\nNo se ha confirmado si la eliminó o si la desactivó de forma temporal, y el jugador no ha hecho declaraciones públicas. Su club, el Al-Qadsiah de Arabia Saudita, pidió respetar la privacidad de la familia durante el duelo.",
-      "imagen": "https://media.bolavip.com/wp-content/uploads/sites/23/2026/12/28162042/Screenshot_2026-12-28-16-20-20-14_1c337646f29875672b5a61192b9010f9-e1798496464391-1200x740.webp",
-      "link": "https://www.infobae.com/mexico/2026/12/29/ana-gabriela-amato-esposa-de-julian-quinones-habria-sido-hospitalizada-por-un-desvanecimiento-antes-de-morir/"
     }
   ]
 }
